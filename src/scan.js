@@ -11,6 +11,7 @@ const MAX_SIZE = 600 * 1024
 // `fastify: '5.x'` inside the metadata object passed to fastify-plugin
 // (or set as Symbol.for('plugin-meta')). Bundled or minified code is covered too.
 const META_RE = /\bfastify\s*:\s*(['"`])([^'"`\n]{1,40})\1/g
+const DYNAMIC_META_RE = /\bfastify\s*:\s*[A-Za-z_$][\w$.?]*\.fastify\b/g
 const SKIP_PKGS = new Set(['fastify', 'fastify-plugin'])
 
 function readJson (file) {
@@ -32,9 +33,26 @@ function jsFiles (dir, out = [], depth = 0) {
   return out
 }
 
+function addRange (found, pkgDir, f, src, index, rawRange) {
+  const r = typeof rawRange === 'string' ? rawRange.trim() : ''
+  if (!r || !/^[\s\dxX*^~<>=|.v-]+$/.test(r) || !validRange(r) || found.has(r)) return
+  const line = src.slice(0, index).split('\n').length
+  found.set(r, { range: r, file: path.relative(pkgDir, f), line })
+}
+
 // Ranges a package declares for Fastify in its plugin metadata.
 function declaredRanges (pkgDir) {
   const found = new Map()
+  let peerLoaded = false
+  let peerRange = null
+  const getPeer = () => {
+    if (!peerLoaded) {
+      peerLoaded = true
+      const pj = readJson(path.join(pkgDir, 'package.json'))
+      peerRange = pj && pj.peerDependencies && pj.peerDependencies.fastify
+    }
+    return peerRange
+  }
   for (const f of jsFiles(pkgDir)) {
     let st
     try { st = fs.statSync(f) } catch { continue }
@@ -43,14 +61,9 @@ function declaredRanges (pkgDir) {
     if (!src.includes('fastify')) continue
     META_RE.lastIndex = 0
     let m
-    while ((m = META_RE.exec(src))) {
-      const r = m[2].trim()
-      if (!/^[\s\dxX*^~<>=|.v-]+$/.test(r) || !validRange(r)) continue
-      if (!found.has(r)) {
-        const line = src.slice(0, m.index).split('\n').length
-        found.set(r, { range: r, file: path.relative(pkgDir, f), line })
-      }
-    }
+    while ((m = META_RE.exec(src))) addRange(found, pkgDir, f, src, m.index, m[2])
+    DYNAMIC_META_RE.lastIndex = 0
+    while ((m = DYNAMIC_META_RE.exec(src))) addRange(found, pkgDir, f, src, m.index, getPeer())
   }
   return [...found.values()]
 }
