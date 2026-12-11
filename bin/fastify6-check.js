@@ -11,7 +11,7 @@ ones will refuse to register on Fastify 6 (FST_ERR_PLUGIN_VERSION_MISMATCH)
 or will make npm install fail (peer range).
 
   --target <version>   Fastify version to check against (default 6.0.0)
-  --format <f>         text (default), json or github
+  --format <f>         text (default), json, github or markdown
   --fail-on <level>    error, warning or none (default none)
   --all                also list plugins that are fine
   -h, --help
@@ -29,7 +29,7 @@ function parseArgs (argv) {
     else if (a.startsWith('-')) throw new Error('unknown option ' + a)
     else o.dir = a
   }
-  if (!['text', 'json', 'github'].includes(o.format)) throw new Error('bad --format')
+  if (!['text', 'json', 'github', 'markdown'].includes(o.format)) throw new Error('bad --format')
   if (!['error', 'warning', 'none'].includes(o.failOn)) throw new Error('bad --fail-on')
   if (!/^\d+\.\d+\.\d+/.test(o.target)) throw new Error('bad --target')
   return o
@@ -49,9 +49,28 @@ const indexUrl = (name) => INDEX + '#' + String(name).replace(/^@/, '').replace(
 
 const esc = (s) => String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A')
 
+// Keep untrusted package metadata as plain Markdown table-cell text.
+const mdCell = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/[\r\n]+/g, ' ').replace(/[\\|\x60*_\[\]]/g, '\\function render (res, o) {')
+
+function renderMarkdown (shown) {
+  const out = [
+    '| Plugin | Installed version | Declared range | Verdict | Index |',
+    '| --- | --- | --- | --- | --- |'
+  ]
+  for (const p of shown) {
+    const ranges = p.ranges.map((r) => r.range)
+    if (p.peer && !ranges.includes(p.peer)) ranges.push(p.peer)
+    out.push('| ' + [mdCell(p.name), mdCell(p.version), mdCell(ranges.join(', ') || '(none)'),
+      mdCell(p.status), '[Index](' + indexUrl(p.name) + ')'].join(' | ') + ' |')
+  }
+  return out.join('\n')
+}
+
 function render (res, o) {
   const shown = res.plugins.filter((p) => o.all || p.issues.length)
   if (o.format === 'json') return JSON.stringify({ ...res, plugins: o.all ? res.plugins : shown }, null, 2)
+  if (o.format === 'markdown') return renderMarkdown(shown)
   const out = []
   if (o.format === 'github') {
     for (const p of shown) {
