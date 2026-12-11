@@ -5,7 +5,7 @@ on:
     - cron: '23 4 * * 2'
   push:
     branches: [main]
-    paths: ['index/**']
+    paths: ['index/**', '.github/workflows/weekly.yml']
 
 permissions:
   contents: write
@@ -40,7 +40,8 @@ jobs:
         if: hashFiles('data/watch-changes.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Upstream change: $(date -u +%F)" --label upstream --body-file data/watch-changes.md || gh issue create --title "Upstream change: $(date -u +%F)" --body-file data/watch-changes.md
+        run: |
+          gh issue create --title "Upstream change: $(date -u +%F)" --label upstream --body-file data/watch-changes.md || gh issue create --title "Upstream change: $(date -u +%F)" --body-file data/watch-changes.md
       - name: Commit data
         run: |
           rm -f data/watch-changes.md
