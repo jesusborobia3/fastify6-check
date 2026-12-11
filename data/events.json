@@ -1,1 +1,182 @@
-[]
+[
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@fastify/hotwire",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "3.1.1",
+  "prevVersion": "3.1.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@fastify/one-line-logger",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "2.2.1",
+  "prevVersion": "2.2.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@fastify/type-provider-typebox",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "6.3.1",
+  "prevVersion": "6.3.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@attaryz/fastify-devtools",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "0.6.4",
+  "prevVersion": "0.6.4",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@eropple/fastify-openapi3",
+  "from": "peer-only",
+  "to": "breaks",
+  "version": "1.0.2",
+  "prevVersion": "1.0.2",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@gquittet/graceful-server",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "6.1.2",
+  "prevVersion": "6.1.2",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@h4ad/serverless-adapter",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "4.4.1",
+  "prevVersion": "4.4.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@jerome1337/fastify-enforce-routes-pattern",
+  "from": "unchecked",
+  "to": "breaks",
+  "version": "1.0.3",
+  "prevVersion": "1.0.3",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "@mgcrea/pino-pretty-compact",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "1.6.0",
+  "prevVersion": "1.6.0",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "cls-rtracer",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "2.6.4",
+  "prevVersion": "2.6.4",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fast-water",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "2.0.0",
+  "prevVersion": "2.0.0",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-casbin",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "4.0.1",
+  "prevVersion": "4.0.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-cloudflare-turnstile",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "2.0.2",
+  "prevVersion": "2.0.2",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-grant",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "5.4.8",
+  "prevVersion": "5.4.8",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-healthcheck",
+  "from": "unchecked",
+  "to": "breaks",
+  "version": "5.1.0",
+  "prevVersion": "5.1.0",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-http2https",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "0.0.3",
+  "prevVersion": "0.0.3",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "fastify-ssr-vite",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "0.0.2",
+  "prevVersion": "0.0.2",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "i18next-http-middleware",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "3.11.2",
+  "prevVersion": "3.11.2",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "nstats",
+  "from": "breaks",
+  "to": "ok",
+  "version": "7.1.1",
+  "prevVersion": "7.1.1",
+  "kind": "retest"
+ },
+ {
+  "date": "2026-12-11T20:53:22.591Z",
+  "name": "validonce",
+  "from": "unchecked",
+  "to": "ok",
+  "version": "0.7.0",
+  "prevVersion": "0.7.0",
+  "kind": "retest"
+ }
+]

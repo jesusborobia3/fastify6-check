@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-11T12:54:27.238Z",
+ "generated": "2026-12-11T20:53:22.591Z",
  "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
  "target": "6.0.0",
  "fastifyLatest": "5.12.9",
  "fastifyNext": "6.0.0-alpha.7",
  "summary": {
   "core:breaks": 52,
-  "core:ok": 3,
-  "core:unchecked": 5,
-  "community:breaks": 74,
-  "community:unchecked": 18,
-  "community:ok": 22,
-  "community:peer-only": 8
+  "core:ok": 6,
+  "core:unchecked": 2,
+  "community:breaks": 76,
+  "community:ok": 36,
+  "community:peer-only": 7,
+  "community:unchecked": 3
  },
  "plugins": [
   {
@@ -480,7 +480,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.7",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/flash - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -498,7 +505,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "9.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/formbody - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -516,7 +530,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/funky - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -557,8 +578,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "3.1.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "@fastify/http-proxy",
@@ -575,7 +602,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.7.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/http-proxy - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -618,7 +652,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/kafka - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -636,7 +677,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "9.4.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/middie - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -654,7 +702,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "10.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/mongodb - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -672,7 +727,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "10.1.9",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/multipart - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -690,7 +752,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/mysql - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -708,7 +777,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/nextjs - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "next"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -726,7 +805,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "8.3.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/oauth2 - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -742,8 +828,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "2.2.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "@fastify/otel",
@@ -760,7 +852,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "NO_PLUGIN_EXPORT: no function export",
+    "added": [
+     "@opentelemetry/api"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -776,7 +878,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "NO_PLUGIN_EXPORT: no function export"
+   },
    "verdict": "unchecked"
   },
   {
@@ -794,7 +903,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.1.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/postgres - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "pg"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -812,7 +931,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.3.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/rate-limit - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -830,7 +956,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "9.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "timeout",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/redis - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -848,7 +981,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "12.9.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/reply-from - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -866,7 +1006,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "7.0.6",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/request-context - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -884,7 +1031,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/response-validation - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -902,7 +1056,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/routes - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -920,7 +1081,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/routes-stats - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -938,7 +1106,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "7.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/schedule - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "toad-scheduler"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -956,7 +1134,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "8.4.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/secure-session - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -999,7 +1184,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.2.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/session - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1017,7 +1209,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "0.6.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/sse - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1035,7 +1234,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/static - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1053,7 +1259,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "9.10.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/swagger - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1071,7 +1284,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.1.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/swagger-ui - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1089,7 +1309,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/throttle - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1105,7 +1332,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "NO_PLUGIN_EXPORT: no function export"
+   },
    "verdict": "unchecked"
   },
   {
@@ -1121,8 +1355,17 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "6.3.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads",
+    "added": [
+     "typebox"
+    ]
+   },
+   "verdict": "ok"
   },
   {
    "name": "@fastify/under-pressure",
@@ -1139,7 +1382,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "9.2.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/under-pressure - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1157,7 +1407,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/url-data - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1175,7 +1432,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "12.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/view - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1193,7 +1457,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "10.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/vite - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1211,7 +1482,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "11.3.8",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/websocket - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1229,7 +1507,14 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "ERR_ASSERTION: serviceName option should not be empty"
+   },
    "verdict": "ok"
   },
   {
@@ -1272,7 +1557,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "0.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @agentregistrar/fastify-wag - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1290,7 +1582,19 @@
    "status": "breaks",
    "brokenNow": true,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @applicazza/fastify-nextjs - expected '3.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "fastify-plugin",
+     "next",
+     "fastify-static"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -1306,8 +1610,17 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "0.6.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads",
+    "added": [
+     "fastify-plugin"
+    ]
+   },
+   "verdict": "ok"
   },
   {
    "name": "@blastorg/fastify-aws-dynamodb-cache",
@@ -1324,15 +1637,22 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-aws-dynamodb-cache - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
    "name": "@clerk/fastify",
    "section": "community",
    "repo": "https://github.com/clerk/javascript/tree/main/packages/fastify",
-   "version": "3.1.117",
-   "published": "2026-12-10T17:48:54.984Z",
+   "version": "3.1.118",
+   "published": "2026-12-11T18:08:14.000Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -1343,7 +1663,7 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "3.1.117",
+    "version": "3.1.118",
     "tested": "2026-12-11",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
@@ -1367,7 +1687,14 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "version-ok",
+    "error": "Error: A SIGINT handler is already registered"
+   },
    "verdict": "ok"
   },
   {
@@ -1383,8 +1710,18 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
-   "verdict": "peer-only"
+   "probe": {
+    "version": "1.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: plugin-auto-0 - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "typebox"
+    ]
+   },
+   "verdict": "breaks"
   },
   {
    "name": "@exortek/fastify-mongo-sanitize",
@@ -1401,7 +1738,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -1419,7 +1762,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: remix-fastify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1460,8 +1810,15 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "6.1.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "TypeError: e.on is not a function"
+   },
+   "verdict": "ok"
   },
   {
    "name": "@guardcore/fastify",
@@ -1476,7 +1833,14 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "4.4.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "ZodError: ["
+   },
    "verdict": "peer-only"
   },
   {
@@ -1492,8 +1856,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "4.4.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "@hey-api/openapi-ts",
@@ -1508,7 +1878,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.99.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "ERR_PACKAGE_PATH_NOT_EXPORTED: No \"exports\" main defined in node_modules/@hey-api/openapi-ts/package.json"
+   },
    "verdict": "unchecked"
   },
   {
@@ -1551,7 +1928,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "12.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-papr-plugin - expected '4.x || 5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "mongodb"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -1569,7 +1956,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "7.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @inferdi/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1585,8 +1979,15 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "1.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @jerome1337/fastify-enforce-routes-pattern - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
   },
   {
    "name": "@matths/fastify-svelte-view",
@@ -1603,7 +2004,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-svelte-view - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1646,7 +2054,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -1664,7 +2078,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.9.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -1682,7 +2102,14 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.4.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "Error: key or secret must specified"
+   },
    "verdict": "ok"
   },
   {
@@ -1698,7 +2125,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "NO_PLUGIN_EXPORT: no function export"
+   },
    "verdict": "unchecked"
   },
   {
@@ -1740,8 +2174,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "1.6.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "@paymos/fastify",
@@ -1758,7 +2198,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @paymos/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1774,7 +2221,13 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "0.17.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "peer-only"
   },
   {
@@ -1792,7 +2245,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-better-sqlite3 - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1832,7 +2292,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.0.0-rc.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @stitchapi/fastify - expected '4.x || 5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "stitchapi"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -1850,7 +2320,18 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: validex - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "@validex/core",
+     "zod"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -1868,7 +2349,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.4.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-problem-details - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1886,7 +2374,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "7.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @zrosenbauer/fastify-prisma - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1926,7 +2421,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -1942,8 +2443,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "2.6.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "elements-fastify",
@@ -1960,7 +2467,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "0.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: elements-fastify - expected '4.x - 5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -1976,8 +2490,15 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "FST_ERR_PLUGIN_INVALID_ASYNC_HANDLER: The water-auto-0 plugin being registered mixes async and callback styles. Async plugin should not mix async and callback style."
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-204",
@@ -2019,7 +2540,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-405 - expected '^5' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2035,7 +2563,16 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "0.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads",
+    "added": [
+     "arktype"
+    ]
+   },
    "verdict": "peer-only"
   },
   {
@@ -2053,7 +2590,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.12.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -2071,7 +2614,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.1.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-auth0-verify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2114,7 +2664,14 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.4.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "ERR_PACKAGE_PATH_NOT_EXPORTED: No \"exports\" main defined in node_modules/fastify-axios/package.json"
+   },
    "verdict": "ok"
   },
   {
@@ -2132,7 +2689,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.1.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-bugsnag - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2150,7 +2714,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-cacheman - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2166,8 +2737,18 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "4.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "TypeError: Cannot read properties of undefined (reading 'printModel')",
+    "added": [
+     "casbin"
+    ]
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-casbin-rest",
@@ -2207,7 +2788,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-cloudevents - expected '^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2223,8 +2811,15 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "2.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "Error: sitekey must be set as a string in the options object."
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-cloudinary",
@@ -2241,7 +2836,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-cloudinary - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2259,7 +2861,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-constraints - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2299,7 +2908,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "3.16.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastifyDecorators - expected '^3.0.0 || ^4.0.0 || ^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2317,7 +2933,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-disablecache - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2335,7 +2958,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-favicon - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2353,7 +2983,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "3.2.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-file-router - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "zod"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -2396,7 +3036,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -2412,8 +3058,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "5.4.8",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-guard",
@@ -2430,7 +3082,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-guard - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2446,15 +3105,22 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "5.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/under-pressure - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
   },
   {
    "name": "fastify-http-errors-enhanced",
    "section": "community",
    "repo": "https://github.com/ShogunPanda/fastify-http-errors-enhanced",
-   "version": "8.0.1",
-   "published": "2026-10-02T13:44:03.189Z",
+   "version": "8.0.2",
+   "published": "2026-12-11T17:57:03.210Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -2465,7 +3131,7 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "8.0.1",
+    "version": "8.0.2",
     "tested": "2026-12-11",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
@@ -2487,7 +3153,13 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.3.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "peer-only"
   },
   {
@@ -2503,8 +3175,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "0.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-https-always",
@@ -2521,7 +3199,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -2539,7 +3223,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-i18n - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2581,7 +3272,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-json-to-xml - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2599,7 +3297,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-keycloak-adapter - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2617,7 +3322,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-kubernetes - expected '^5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2635,7 +3347,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-kysely - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2678,7 +3397,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-list-routes - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2696,7 +3422,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.4.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-lm - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2714,7 +3447,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-log-controller - expected '^5' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2732,7 +3472,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.5.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-markdown - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2775,7 +3522,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.2.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-mongodb-sanitizer - expected '^4.x || ^5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2793,7 +3547,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.2.28",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-mongoose-api - expected '^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2811,7 +3572,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-mosquitto-dynsec - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2829,7 +3597,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "ERR_MODULE_NOT_FOUND: Cannot find module 'node_modules/fastify-multilingual/dist/plugin.js' imported from /home/runner/work/fastify6-check/fastify6-check/index/pr"
+   },
    "verdict": "breaks"
   },
   {
@@ -2871,7 +3646,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "7.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-no-icon - expected '^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2889,15 +3671,22 @@
    "status": "breaks",
    "brokenNow": true,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: opaque-apake - expected '4.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
    "name": "fastify-openapi-docs",
    "section": "community",
    "repo": "https://github.com/ShogunPanda/fastify-openapi-docs",
-   "version": "6.0.1",
-   "published": "2026-10-02T13:37:48.896Z",
+   "version": "6.0.2",
+   "published": "2026-12-11T16:20:37.105Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -2907,7 +3696,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-openapi-docs - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2926,7 +3722,14 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.13.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "Error: 'specification' parameter must contain a valid specification of a supported OpenApi version"
+   },
    "verdict": "ok"
   },
   {
@@ -2969,7 +3772,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-orama - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -2987,7 +3797,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-override - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3005,7 +3822,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "1.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-param-schema-validation - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3021,7 +3845,14 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "1.4.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "NO_PLUGIN_EXPORT: no function export"
+   },
    "verdict": "peer-only"
   },
   {
@@ -3061,15 +3892,21 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
    "name": "fastify-print-routes",
    "section": "community",
    "repo": "https://github.com/ShogunPanda/fastify-print-routes",
-   "version": "6.0.1",
-   "published": "2026-10-02T13:43:22.440Z",
+   "version": "6.0.2",
+   "published": "2026-12-11T18:00:09.891Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -3079,7 +3916,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-print-routes - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3097,7 +3941,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-qs - expected '^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3115,7 +3966,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -3161,7 +4018,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-raw-body - expected '^5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3179,7 +4043,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-route-preset - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3197,7 +4068,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-s3-buckets - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "@aws-sdk/client-s3"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -3215,7 +4096,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "4.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-schema-constraint - expected '^5.0.0' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3258,7 +4146,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "2.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-slow-down - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3276,7 +4171,13 @@
    "status": "ok",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
    "verdict": "ok"
   },
   {
@@ -3294,7 +4195,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-sqlite - expected '^5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3312,7 +4220,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "5.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   },
    "verdict": "breaks"
   },
   {
@@ -3328,8 +4243,18 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "0.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "FST_ERR_PLUGIN_INVALID_ASYNC_HANDLER: The ssr-auto-0 plugin being registered mixes async and callback styles. Async plugin should not mix async and callback style.",
+    "added": [
+     "vite"
+    ]
+   },
+   "verdict": "ok"
   },
   {
    "name": "fastify-type-provider-zod",
@@ -3344,7 +4269,16 @@
    "status": "peer-only",
    "brokenNow": false,
    "peerBlocks": true,
-   "probe": null,
+   "probe": {
+    "version": "7.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads",
+    "added": [
+     "zod"
+    ]
+   },
    "verdict": "peer-only"
   },
   {
@@ -3362,7 +4296,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-user-agent - expected '^5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3380,7 +4321,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/websocket - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3398,7 +4346,14 @@
    "status": "breaks",
    "brokenNow": true,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "0.1.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-web-response - expected '4.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3416,7 +4371,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "3.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-xml-body-parser - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3432,15 +4394,21 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "3.11.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   },
   {
    "name": "mercurius",
    "section": "community",
    "repo": "https://mercurius.dev/",
-   "version": "16.14.0",
-   "published": "2026-12-09T11:44:52.492Z",
+   "version": "16.14.2",
+   "published": "2026-12-11T18:02:12.671Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -3450,7 +4418,17 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "16.14.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: mercurius - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "graphql"
+    ]
+   },
    "verdict": "breaks"
   },
   {
@@ -3468,8 +4446,15 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "breaks"
+   "probe": {
+    "version": "7.1.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "TypeError: Cannot read properties of undefined (reading 'indexOf')"
+   },
+   "verdict": "ok"
   },
   {
    "name": "oas-fastify",
@@ -3511,7 +4496,14 @@
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
+   "probe": {
+    "version": "6.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: pubsub-http-handler - expected '5.x' fastify version, '6.0.0' is installed"
+   },
    "verdict": "breaks"
   },
   {
@@ -3527,8 +4519,14 @@
    "status": "unchecked",
    "brokenNow": false,
    "peerBlocks": false,
-   "probe": null,
-   "verdict": "unchecked"
+   "probe": {
+    "version": "0.7.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
   }
  ]
 }

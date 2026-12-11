@@ -198,7 +198,7 @@
    "error": "mismatch: fastify-plugin: crudify-mongo - expected '4.x || 5.x' fastify version, '6.0.0' is installed"
   },
   "@clerk/fastify": {
-   "version": "3.1.117",
+   "version": "3.1.118",
    "tested": "2026-12-11",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
@@ -286,7 +286,7 @@
    "error": "mismatch: fastify-plugin: fastify-good-session - expected '^3.0.0' fastify version, '6.0.0' is installed"
   },
   "fastify-http-errors-enhanced": {
-   "version": "8.0.1",
+   "version": "8.0.2",
    "tested": "2026-12-11",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
@@ -356,8 +356,1144 @@
    "real": "loads",
    "sim": "mismatch",
    "error": "mismatch: fastify-plugin: fastify-ses - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/flash": {
+   "version": "6.0.7",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/flash - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/formbody": {
+   "version": "9.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/formbody - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/funky": {
+   "version": "4.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/funky - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/hotwire": {
+   "version": "3.1.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@fastify/http-proxy": {
+   "version": "11.7.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/http-proxy - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/kafka": {
+   "version": "4.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/kafka - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/middie": {
+   "version": "9.4.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/middie - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/mongodb": {
+   "version": "10.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/mongodb - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/multipart": {
+   "version": "10.1.9",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/multipart - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/mysql": {
+   "version": "5.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/mysql - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/nextjs": {
+   "version": "11.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/nextjs - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "next"
+   ]
+  },
+  "@fastify/oauth2": {
+   "version": "8.3.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/oauth2 - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/one-line-logger": {
+   "version": "2.2.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@fastify/otel": {
+   "version": "1.0.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "NO_PLUGIN_EXPORT: no function export",
+   "added": [
+    "@opentelemetry/api"
+   ]
+  },
+  "@fastify/passport": {
+   "version": "4.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "NO_PLUGIN_EXPORT: no function export"
+  },
+  "@fastify/postgres": {
+   "version": "6.1.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/postgres - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "pg"
+   ]
+  },
+  "@fastify/rate-limit": {
+   "version": "11.3.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/rate-limit - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/redis": {
+   "version": "9.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "timeout",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/redis - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/reply-from": {
+   "version": "12.9.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/reply-from - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/request-context": {
+   "version": "7.0.6",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/request-context - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/response-validation": {
+   "version": "3.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/response-validation - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/routes": {
+   "version": "6.0.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/routes - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/routes-stats": {
+   "version": "4.0.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/routes-stats - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/schedule": {
+   "version": "7.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/schedule - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "toad-scheduler"
+   ]
+  },
+  "@fastify/secure-session": {
+   "version": "8.4.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/secure-session - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/session": {
+   "version": "11.2.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/session - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/sse": {
+   "version": "0.6.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/sse - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/static": {
+   "version": "11.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/static - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/swagger": {
+   "version": "9.10.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/swagger - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/swagger-ui": {
+   "version": "6.1.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/swagger-ui - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/throttle": {
+   "version": "3.0.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/throttle - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/type-provider-json-schema-to-ts": {
+   "version": "5.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "NO_PLUGIN_EXPORT: no function export"
+  },
+  "@fastify/type-provider-typebox": {
+   "version": "6.3.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads",
+   "added": [
+    "typebox"
+   ]
+  },
+  "@fastify/under-pressure": {
+   "version": "9.2.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/under-pressure - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/url-data": {
+   "version": "6.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/url-data - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/view": {
+   "version": "12.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/view - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/vite": {
+   "version": "10.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/vite - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/websocket": {
+   "version": "11.3.8",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/websocket - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@fastify/zipkin": {
+   "version": "4.0.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "ERR_ASSERTION: serviceName option should not be empty"
+  },
+  "@agentregistrar/fastify-wag": {
+   "version": "0.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @agentregistrar/fastify-wag - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@applicazza/fastify-nextjs": {
+   "version": "0.2.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @applicazza/fastify-nextjs - expected '3.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "fastify-plugin",
+    "next",
+    "fastify-static"
+   ]
+  },
+  "@attaryz/fastify-devtools": {
+   "version": "0.6.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads",
+   "added": [
+    "fastify-plugin"
+   ]
+  },
+  "@blastorg/fastify-aws-dynamodb-cache": {
+   "version": "3.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-aws-dynamodb-cache - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@dnlup/fastify-traps": {
+   "version": "3.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "version-ok",
+   "error": "Error: A SIGINT handler is already registered"
+  },
+  "@eropple/fastify-openapi3": {
+   "version": "1.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: plugin-auto-0 - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "typebox"
+   ]
+  },
+  "@exortek/fastify-mongo-sanitize": {
+   "version": "4.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@exortek/remix-fastify": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: remix-fastify - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@gquittet/graceful-server": {
+   "version": "6.1.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "TypeError: e.on is not a function"
+  },
+  "@guardcore/fastify": {
+   "version": "4.4.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "ZodError: ["
+  },
+  "@h4ad/serverless-adapter": {
+   "version": "4.4.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@hey-api/openapi-ts": {
+   "version": "0.99.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "ERR_PACKAGE_PATH_NOT_EXPORTED: No \"exports\" main defined in node_modules/@hey-api/openapi-ts/package.json"
+  },
+  "@inaiat/fastify-papr": {
+   "version": "12.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-papr-plugin - expected '4.x || 5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "mongodb"
+   ]
+  },
+  "@inferdi/fastify": {
+   "version": "7.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @inferdi/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@jerome1337/fastify-enforce-routes-pattern": {
+   "version": "1.0.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @jerome1337/fastify-enforce-routes-pattern - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@matths/fastify-svelte-view": {
+   "version": "1.0.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-svelte-view - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@mgcrea/fastify-graceful-exit": {
+   "version": "1.2.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@mgcrea/fastify-request-logger": {
+   "version": "1.9.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@mgcrea/fastify-session": {
+   "version": "2.4.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "Error: key or secret must specified"
+  },
+  "@mgcrea/fastify-session-redis-store": {
+   "version": "1.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "NO_PLUGIN_EXPORT: no function export"
+  },
+  "@mgcrea/pino-pretty-compact": {
+   "version": "1.6.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@paymos/fastify": {
+   "version": "1.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @paymos/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@pompelmi/fastify-plugin": {
+   "version": "0.17.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "@punkish/fastify-better-sqlite3": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-better-sqlite3 - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@stitchapi/fastify": {
+   "version": "1.0.0-rc.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @stitchapi/fastify - expected '4.x || 5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "stitchapi"
+   ]
+  },
+  "@validex/fastify": {
+   "version": "1.0.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: validex - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "@validex/core",
+    "zod"
+   ]
+  },
+  "@yeliex/fastify-problem-details": {
+   "version": "1.4.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-problem-details - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "@zrosenbauer/fastify-prisma": {
+   "version": "7.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @zrosenbauer/fastify-prisma - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "arecibo": {
+   "version": "5.2.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "cls-rtracer": {
+   "version": "2.6.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "elements-fastify": {
+   "version": "0.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: elements-fastify - expected '4.x - 5.x' fastify version, '6.0.0' is installed"
+  },
+  "fast-water": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "FST_ERR_PLUGIN_INVALID_ASYNC_HANDLER: The water-auto-0 plugin being registered mixes async and callback styles. Async plugin should not mix async and callback style."
+  },
+  "fastify-405": {
+   "version": "4.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-405 - expected '^5' fastify version, '6.0.0' is installed"
+  },
+  "fastify-arktype": {
+   "version": "0.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads",
+   "added": [
+    "arktype"
+   ]
+  },
+  "fastify-ata": {
+   "version": "0.12.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-auth0-verify": {
+   "version": "4.1.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-auth0-verify - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-axios": {
+   "version": "1.4.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "ERR_PACKAGE_PATH_NOT_EXPORTED: No \"exports\" main defined in node_modules/fastify-axios/package.json"
+  },
+  "fastify-bugsnag": {
+   "version": "5.1.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-bugsnag - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-cacheman": {
+   "version": "5.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-cacheman - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-casbin": {
+   "version": "4.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "TypeError: Cannot read properties of undefined (reading 'printModel')",
+   "added": [
+    "casbin"
+   ]
+  },
+  "fastify-cloudevents": {
+   "version": "5.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-cloudevents - expected '^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-cloudflare-turnstile": {
+   "version": "2.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "Error: sitekey must be set as a string in the options object."
+  },
+  "fastify-cloudinary": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-cloudinary - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-constraints": {
+   "version": "2.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-constraints - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-decorators": {
+   "version": "3.16.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastifyDecorators - expected '^3.0.0 || ^4.0.0 || ^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-disablecache": {
+   "version": "5.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-disablecache - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-favicon": {
+   "version": "5.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-favicon - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-file-router": {
+   "version": "3.2.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-file-router - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "zod"
+   ]
+  },
+  "fastify-graceful-shutdown": {
+   "version": "5.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-grant": {
+   "version": "5.4.8",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-guard": {
+   "version": "3.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-guard - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-healthcheck": {
+   "version": "5.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/under-pressure - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-http-exceptions": {
+   "version": "1.3.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-http2https": {
+   "version": "0.0.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-https-always": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-i18n": {
+   "version": "3.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-i18n - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-json-to-xml": {
+   "version": "3.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-json-to-xml - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-keycloak-adapter": {
+   "version": "3.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-keycloak-adapter - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-kubernetes": {
+   "version": "1.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-kubernetes - expected '^5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-kysely": {
+   "version": "2.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-kysely - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-list-routes": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-list-routes - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-lm": {
+   "version": "1.4.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-lm - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-log-controller": {
+   "version": "2.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-log-controller - expected '^5' fastify version, '6.0.0' is installed"
+  },
+  "fastify-markdown": {
+   "version": "0.5.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-markdown - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-mongodb-sanitizer": {
+   "version": "1.2.5",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-mongodb-sanitizer - expected '^4.x || ^5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-mongoose-api": {
+   "version": "1.2.28",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-mongoose-api - expected '^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-mosquitto-dynsec": {
+   "version": "1.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-mosquitto-dynsec - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-multilingual": {
+   "version": "1.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "ERR_MODULE_NOT_FOUND: Cannot find module 'node_modules/fastify-multilingual/dist/plugin.js' imported from /home/runner/work/fastify6-check/fastify6-check/index/pr"
+  },
+  "fastify-no-icon": {
+   "version": "7.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-no-icon - expected '^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-opaque-apake": {
+   "version": "0.2.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: opaque-apake - expected '4.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-openapi-docs": {
+   "version": "6.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-openapi-docs - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-openapi-glue": {
+   "version": "4.13.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "Error: 'specification' parameter must contain a valid specification of a supported OpenApi version"
+  },
+  "fastify-orama": {
+   "version": "4.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-orama - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-override": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-override - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-param-schema-validation": {
+   "version": "1.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-param-schema-validation - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-passkit-webservice": {
+   "version": "1.4.4",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "NO_PLUGIN_EXPORT: no function export"
+  },
+  "fastify-piscina": {
+   "version": "5.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-print-routes": {
+   "version": "6.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-print-routes - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-qs": {
+   "version": "5.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-qs - expected '^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-racing": {
+   "version": "4.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-raw-body": {
+   "version": "6.0.3",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-raw-body - expected '^5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-route-preset": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-route-preset - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-s3-buckets": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-s3-buckets - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "@aws-sdk/client-s3"
+   ]
+  },
+  "fastify-schema-constraint": {
+   "version": "4.0.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-schema-constraint - expected '^5.0.0' fastify version, '6.0.0' is installed"
+  },
+  "fastify-slow-down": {
+   "version": "2.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-slow-down - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-split-validator": {
+   "version": "5.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "fastify-sqlite": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-sqlite - expected '^5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-sqlite-typed": {
+   "version": "5.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "import-error",
+   "sim": "import-error",
+   "error": "Error: Could not locate the bindings file. Tried:"
+  },
+  "fastify-ssr-vite": {
+   "version": "0.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "FST_ERR_PLUGIN_INVALID_ASYNC_HANDLER: The ssr-auto-0 plugin being registered mixes async and callback styles. Async plugin should not mix async and callback style.",
+   "added": [
+    "vite"
+   ]
+  },
+  "fastify-type-provider-zod": {
+   "version": "7.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads",
+   "added": [
+    "zod"
+   ]
+  },
+  "fastify-user-agent": {
+   "version": "2.0.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-user-agent - expected '^5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-uws": {
+   "version": "2.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: @fastify/websocket - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-web-response": {
+   "version": "0.1.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-web-response - expected '4.x' fastify version, '6.0.0' is installed"
+  },
+  "fastify-xml-body-parser": {
+   "version": "3.0.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: fastify-xml-body-parser - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "i18next-http-middleware": {
+   "version": "3.11.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
+  },
+  "mercurius": {
+   "version": "16.14.2",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: mercurius - expected '5.x' fastify version, '6.0.0' is installed",
+   "added": [
+    "graphql"
+   ]
+  },
+  "nstats": {
+   "version": "7.1.1",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "version-ok",
+   "sim": "version-ok",
+   "error": "TypeError: Cannot read properties of undefined (reading 'indexOf')"
+  },
+  "pubsub-http-handler": {
+   "version": "6.1.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "mismatch",
+   "error": "mismatch: fastify-plugin: pubsub-http-handler - expected '5.x' fastify version, '6.0.0' is installed"
+  },
+  "validonce": {
+   "version": "0.7.0",
+   "tested": "2026-12-11",
+   "fastify": "6.0.0-alpha.7",
+   "real": "loads",
+   "sim": "loads"
   }
  },
  "fastify": "6.0.0-alpha.7",
- "updated": "2026-12-11T12:54:14.422Z"
+ "updated": "2026-12-11T20:53:09.768Z"
 }
