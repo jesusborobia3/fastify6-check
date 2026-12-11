@@ -5,7 +5,7 @@ const fs = require('fs')
 const os = require('os')
 const path = require('path')
 const { execFileSync, spawnSync } = require('child_process')
-const { scan, judge } = require('../src/scan')
+const { scan, judge, declaredRanges } = require('../src/scan')
 
 const CLI = path.join(__dirname, '..', 'bin', 'fastify6-check.js')
 
@@ -93,4 +93,51 @@ test('cli: text, json, github and exit codes', () => {
   assert.strictEqual(spawnSync(process.execPath, [CLI, root, '--target', '5.12.0', '--fail-on', 'warning']).status, 1, 'plugin-old breaks on 5 too')
   assert.strictEqual(spawnSync(process.execPath, [CLI, root, '--format', 'xml']).status, 2)
   assert.strictEqual(spawnSync(process.execPath, [CLI, os.tmpdir() + '/nope-f6c']).status, 2)
+})
+
+test('declaredRanges falls back to peerDependencies.fastify for runtime metadata', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'f6c-dyn-'))
+  try {
+    fs.writeFileSync(path.join(root, 'package.json'), JSON.stringify({
+      name: 'app',
+      dependencies: { fastify: '^5.0.0', 'plugin-dyn-breaks': '1', 'plugin-dyn-ok': '1', 'plugin-dyn-nopeer': '1' }
+    }))
+    pkg(root, 'node_modules/fastify', { name: 'fastify', version: '5.12.8' }, { 'fastify.js': fp('5.x') })
+    pkg(root, 'node_modules/plugin-dyn-breaks', {
+      name: 'plugin-dyn-breaks',
+      version: '1.0.0',
+      dependencies: { 'fastify-plugin': '^5' },
+      peerDependencies: { fastify: '^5.0.0' }
+    }, {
+      'index.js': "const fp = require('fastify-plugin')\nconst { peerDependencies } = require('./package.json')\nmodule.exports = fp(async function () {}, { fastify: peerDependencies.fastify })\n"
+    })
+    pkg(root, 'node_modules/plugin-dyn-ok', {
+      name: 'plugin-dyn-ok',
+      version: '1.0.0',
+      dependencies: { 'fastify-plugin': '^5' },
+      peerDependencies: { fastify: '>=5' }
+    }, {
+      'index.js': "const fp = require('fastify-plugin')\nconst pkg = require('./package.json')\nmodule.exports = fp(async function () {}, { fastify: pkg.peerDependencies.fastify })\n"
+    })
+    pkg(root, 'node_modules/plugin-dyn-nopeer', {
+      name: 'plugin-dyn-nopeer',
+      version: '1.0.0',
+      dependencies: { 'fastify-plugin': '^5' }
+    }, {
+      'index.js': "const fp = require('fastify-plugin')\nmodule.exports = fp(async function () {}, { fastify: peerDependencies.fastify })\n"
+    })
+
+    const res = scan(root)
+    const by = Object.fromEntries(res.plugins.map((p) => [p.name, p]))
+    assert.strictEqual(by['plugin-dyn-breaks'].status, 'breaks')
+    assert.deepStrictEqual(by['plugin-dyn-breaks'].ranges.map((r) => r.range), ['^5.0.0'])
+    assert.strictEqual(by['plugin-dyn-breaks'].ranges[0].line, 3)
+    assert.ok(by['plugin-dyn-breaks'].issues.some((i) => i.code === 'FST_ERR_PLUGIN_VERSION_MISMATCH'))
+    assert.strictEqual(by['plugin-dyn-ok'].status, 'ok')
+    assert.deepStrictEqual(by['plugin-dyn-ok'].ranges.map((r) => r.range), ['>=5'])
+    assert.strictEqual(by['plugin-dyn-nopeer'], undefined)
+    assert.deepStrictEqual(declaredRanges(path.join(root, 'node_modules/plugin-dyn-nopeer')), [])
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
 })
