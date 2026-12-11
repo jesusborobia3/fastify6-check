@@ -51,6 +51,22 @@ For each package under `node_modules` that depends on `fastify-plugin` or `fasti
 
 False positives are possible if a plugin has an unrelated `fastify: '…'` string in its runtime code. In that case run your app on Fastify 6 to confirm before you replace anything. Please open an issue with the package name.
 
+## Ecosystem index
+
+`data/index.json` covers every plugin listed in Fastify's [Ecosystem.md](https://github.com/fastify/fastify/blob/main/docs/Guides/Ecosystem.md) (60 core, 122 community). Each week a workflow:
+
+1. downloads the tarball of each plugin's latest npm version and reads its declared range with the same code the CLI uses;
+2. installs each plugin next to `fastify@next` on Node 22 and registers it twice: once as is (during the alpha Fastify lets 5.x plugins through) and once with `app.version` reported as `6.0.0`, which is what the final release will check against;
+3. watches `lib/plugin-utils.js`, the V6 migration guide and the `latest` tag, and opens an issue if one of them changes.
+
+First run (11 Dec 2026, `fastify@6.0.0-alpha.7`): 52 of 60 core plugins and 74 of 122 community plugins declare a range that excludes 6.0.0. Six community plugins already exclude Fastify 5. In a load test of 44 plugins, every one of the 32 that the static scan marks as `BREAKS` threw `FST_ERR_PLUGIN_VERSION_MISMATCH` on the simulated 6.0.0.
+
+```sh
+node index/build.js          # static scan -> data/index.json
+node index/probe.js --limit 20   # load test (needs Node 22) -> data/probe.json
+node index/build.js          # merge
+```
+
 ## License
 
 MIT. Not affiliated with the Fastify project.

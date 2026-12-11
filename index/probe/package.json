@@ -1,0 +1,6 @@
+{
+  "name": "fastify6-check-probe",
+  "private": true,
+  "description": "Scratch dir for the load test. Plugins are installed here with --no-save.",
+  "type": "module"
+}

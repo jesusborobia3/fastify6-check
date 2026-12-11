@@ -1,0 +1,3534 @@
+{
+ "generated": "2026-12-11T12:54:27.238Z",
+ "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
+ "target": "6.0.0",
+ "fastifyLatest": "5.12.9",
+ "fastifyNext": "6.0.0-alpha.7",
+ "summary": {
+  "core:breaks": 52,
+  "core:ok": 3,
+  "core:unchecked": 5,
+  "community:breaks": 74,
+  "community:unchecked": 18,
+  "community:ok": 22,
+  "community:peer-only": 8
+ },
+ "plugins": [
+  {
+   "name": "@fastify/accepts",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-accepts",
+   "version": "5.0.7",
+   "published": "2026-10-09T13:23:13.805Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "5.0.7",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/accepts - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/accepts-serializer",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-accepts-serializer",
+   "version": "6.0.6",
+   "published": "2026-10-09T13:57:58.061Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.0.6",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/accepts-serializer - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/auth",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-auth",
+   "version": "5.1.2",
+   "published": "2026-10-09T11:15:44.303Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "5.1.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/auth - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/autoload",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-autoload",
+   "version": "6.6.0",
+   "published": "2026-11-17T20:02:09.660Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.6.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "TypeError: Cannot read properties of undefined (reading 'split')"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "@fastify/awilix",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-awilix",
+   "version": "8.3.2",
+   "published": "2026-10-24T13:58:35.769Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "8.3.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/awilix - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "awilix"
+    ]
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/aws-lambda",
+   "section": "core",
+   "repo": "https://github.com/fastify/aws-lambda-fastify",
+   "version": "6.4.2",
+   "published": "2026-10-10T10:01:35.918Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.4.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "@fastify/basic-auth",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-basic-auth",
+   "version": "6.3.1",
+   "published": "2026-10-09T14:47:43.026Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.3.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/basic-auth - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/bearer-auth",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-bearer-auth",
+   "version": "10.1.4",
+   "published": "2026-10-08T11:20:34.686Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "10.1.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/bearer-auth - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/caching",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-caching",
+   "version": "9.0.6",
+   "published": "2026-11-14T18:48:45.041Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "9.0.6",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/caching - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/circuit-breaker",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-circuit-breaker",
+   "version": "4.0.4",
+   "published": "2026-10-09T09:09:55.856Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "4.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/circuit-breaker - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/compress",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-compress",
+   "version": "9.3.1",
+   "published": "2026-11-28T10:39:23.252Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "9.3.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/compress - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/cookie",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-cookie",
+   "version": "11.1.5",
+   "published": "2026-10-27T07:06:49.876Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "11.1.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/cookie - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/cors",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-cors",
+   "version": "11.4.3",
+   "published": "2026-11-13T10:29:05.098Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "11.4.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/cors - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/csrf-protection",
+   "section": "core",
+   "repo": "https://github.com/fastify/csrf-protection",
+   "version": "8.0.2",
+   "published": "2026-10-09T08:25:34.534Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "8.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/csrf-protection - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/elasticsearch",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-elasticsearch",
+   "version": "4.0.5",
+   "published": "2026-10-09T14:40:30.233Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "4.0.5",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/elasticsearch - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "@elastic/elasticsearch"
+    ]
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/env",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-env",
+   "version": "7.0.1",
+   "published": "2026-10-09T14:38:24.215Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "7.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/env - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/etag",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-etag",
+   "version": "6.2.2",
+   "published": "2026-11-05T21:51:12.962Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.2.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/etag - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/express",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-express",
+   "version": "4.0.14",
+   "published": "2026-11-26T08:49:11.278Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "4.0.14",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/express - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/flash",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-flash",
+   "version": "6.0.7",
+   "published": "2026-12-07T14:55:29.268Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/formbody",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-formbody",
+   "version": "9.0.2",
+   "published": "2026-11-14T18:18:17.255Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/funky",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-funky",
+   "version": "4.0.5",
+   "published": "2026-10-20T14:06:03.628Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/helmet",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-helmet",
+   "version": "13.2.1",
+   "published": "2026-12-04T14:39:48.196Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "13.2.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/helmet - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/hotwire",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-hotwire",
+   "version": "3.1.1",
+   "published": "2026-10-09T14:51:14.805Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@fastify/http-proxy",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-http-proxy",
+   "version": "11.7.2",
+   "published": "2026-12-03T16:59:00.523Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/jwt",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-jwt",
+   "version": "10.2.9",
+   "published": "2026-11-23T15:29:32.658Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "10.2.9",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/jwt - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/kafka",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-kafka",
+   "version": "4.0.1",
+   "published": "2026-10-08T13:17:41.078Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/middie",
+   "section": "core",
+   "repo": "https://github.com/fastify/middie",
+   "version": "9.4.0",
+   "published": "2026-11-26T10:42:45.665Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/mongodb",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-mongodb",
+   "version": "10.0.2",
+   "published": "2026-10-09T14:54:49.765Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/multipart",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-multipart",
+   "version": "10.1.9",
+   "published": "2026-11-16T11:11:17.996Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/mysql",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-mysql",
+   "version": "5.0.5",
+   "published": "2026-10-15T09:34:03.200Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/nextjs",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-nextjs",
+   "version": "11.0.1",
+   "published": "2026-10-09T15:42:41.122Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/oauth2",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-oauth2",
+   "version": "8.3.3",
+   "published": "2026-12-09T14:47:56.304Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/one-line-logger",
+   "section": "core",
+   "repo": "https://github.com/fastify/one-line-logger",
+   "version": "2.2.1",
+   "published": "2026-10-10T10:27:58.582Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@fastify/otel",
+   "section": "core",
+   "repo": "https://github.com/fastify/otel",
+   "version": "1.0.3",
+   "published": "2026-12-09T11:06:40.421Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.1.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/passport",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-passport",
+   "version": "4.0.5",
+   "published": "2026-12-07T15:02:09.214Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@fastify/postgres",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-postgres",
+   "version": "6.1.3",
+   "published": "2026-11-28T09:45:52.579Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/rate-limit",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-rate-limit",
+   "version": "11.3.0",
+   "published": "2026-11-20T18:38:25.058Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/redis",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-redis",
+   "version": "9.0.1",
+   "published": "2026-10-09T10:43:54.141Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/reply-from",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-reply-from",
+   "version": "12.9.2",
+   "published": "2026-11-25T22:17:22.795Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/request-context",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-request-context",
+   "version": "7.0.6",
+   "published": "2026-12-03T20:51:54.754Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/response-validation",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-response-validation",
+   "version": "3.0.5",
+   "published": "2026-10-09T15:11:14.851Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/routes",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-routes",
+   "version": "6.0.4",
+   "published": "2026-10-09T08:20:38.494Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/routes-stats",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-routes-stats",
+   "version": "4.0.4",
+   "published": "2026-10-09T08:33:55.231Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/schedule",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-schedule",
+   "version": "7.0.2",
+   "published": "2026-10-18T19:54:21.243Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/secure-session",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-secure-session",
+   "version": "8.4.2",
+   "published": "2026-11-02T09:09:42.284Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/sensible",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-sensible",
+   "version": "6.0.8",
+   "published": "2026-11-14T10:20:26.678Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "6.0.8",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/sensible - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/session",
+   "section": "core",
+   "repo": "https://github.com/fastify/session",
+   "version": "11.2.2",
+   "published": "2026-12-11T11:14:29.392Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/sse",
+   "section": "core",
+   "repo": "https://github.com/fastify/sse",
+   "version": "0.6.3",
+   "published": "2026-12-09T14:20:59.417Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.x",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/static",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-static",
+   "version": "11.0.0",
+   "published": "2026-11-26T11:08:40.864Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/swagger",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-swagger",
+   "version": "9.10.0",
+   "published": "2026-12-10T16:02:45.459Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/swagger-ui",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-swagger-ui",
+   "version": "6.1.5",
+   "published": "2026-11-20T18:18:22.436Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/throttle",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-throttle",
+   "version": "3.0.4",
+   "published": "2026-10-09T08:42:07.381Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/type-provider-json-schema-to-ts",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-type-provider-json-schema-to-ts",
+   "version": "5.0.1",
+   "published": "2026-10-10T10:15:14.718Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@fastify/type-provider-typebox",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-type-provider-typebox",
+   "version": "6.3.1",
+   "published": "2026-12-07T15:26:34.203Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@fastify/under-pressure",
+   "section": "core",
+   "repo": "https://github.com/fastify/under-pressure",
+   "version": "9.2.2",
+   "published": "2026-11-17T15:22:28.001Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/url-data",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-url-data",
+   "version": "6.0.5",
+   "published": "2026-10-10T10:54:01.382Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/view",
+   "section": "core",
+   "repo": "https://github.com/fastify/point-of-view",
+   "version": "12.0.1",
+   "published": "2026-10-08T16:25:27.901Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/vite",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-vite",
+   "version": "10.0.0",
+   "published": "2026-07-29T18:16:24.289Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": ">=5",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/websocket",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-websocket",
+   "version": "11.3.8",
+   "published": "2026-12-01T09:27:15.988Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@fastify/zipkin",
+   "section": "core",
+   "repo": "https://github.com/fastify/fastify-zipkin",
+   "version": "4.0.4",
+   "published": "2026-10-08T15:37:00.040Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@aaroncadillac/crudify-mongo",
+   "section": "community",
+   "repo": "https://github.com/aaroncadillac/crudify-mongo",
+   "version": "3.2.0",
+   "published": "2026-10-26T05:55:41.522Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x || 5.x"
+   ],
+   "peer": "^4.0.0 || ^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "3.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: crudify-mongo - expected '4.x || 5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@agentregistrar/fastify-wag",
+   "section": "community",
+   "repo": "https://github.com/agentregistrar/fastify-wag",
+   "version": "0.1.0",
+   "published": "2026-12-09T11:07:13.517Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@applicazza/fastify-nextjs",
+   "section": "community",
+   "repo": "https://github.com/applicazza/fastify-nextjs",
+   "version": "0.2.0",
+   "published": "2021-08-06T08:20:48.181Z",
+   "deprecated": null,
+   "ranges": [
+    "3.x"
+   ],
+   "peer": "*",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@attaryz/fastify-devtools",
+   "section": "community",
+   "repo": "https://github.com/attaryz/fastify-devtools",
+   "version": "0.6.4",
+   "published": "2025-10-06T18:04:55.040Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">=5.0.0",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@blastorg/fastify-aws-dynamodb-cache",
+   "section": "community",
+   "repo": "https://github.com/blastorg/fastify-aws-dynamodb-cache",
+   "version": "3.0.1",
+   "published": "2026-06-05T11:34:55.829Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": ">=5",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@clerk/fastify",
+   "section": "community",
+   "repo": "https://github.com/clerk/javascript/tree/main/packages/fastify",
+   "version": "3.1.117",
+   "published": "2026-12-10T17:48:54.984Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": ">=5",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "3.1.117",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @clerk/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@dnlup/fastify-traps",
+   "section": "community",
+   "repo": "https://github.com/dnlup/fastify-traps",
+   "version": "3.1.0",
+   "published": "2024-11-29T09:29:26.943Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@eropple/fastify-openapi3",
+   "section": "community",
+   "repo": "https://github.com/eropple/fastify-openapi3",
+   "version": "1.0.2",
+   "published": "2026-02-05T01:40:47.149Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "@exortek/fastify-mongo-sanitize",
+   "section": "community",
+   "repo": "https://github.com/ExorTek/fastify-mongo-sanitize",
+   "version": "4.0.0",
+   "published": "2026-10-26T10:49:56.262Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.x.x"
+   ],
+   "peer": ">=4.0.0",
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@exortek/remix-fastify",
+   "section": "community",
+   "repo": "https://github.com/ExorTek/remix-fastify",
+   "version": "2.0.0",
+   "published": "2026-03-09T14:15:57.861Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.x",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@glidemq/fastify",
+   "section": "community",
+   "repo": "https://github.com/avifenesh/glidemq-fastify",
+   "version": "0.3.3",
+   "published": "2026-10-24T14:35:47.206Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": ">=5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "0.3.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @glidemq/fastify - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@gquittet/graceful-server",
+   "section": "community",
+   "repo": "https://github.com/gquittet/graceful-server",
+   "version": "6.1.2",
+   "published": "2026-11-17T19:25:46.377Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@guardcore/fastify",
+   "section": "community",
+   "repo": "https://github.com/Guard-Core/guard-core-ts/tree/master/packages/fastify",
+   "version": "4.4.0",
+   "published": "2026-10-15T20:43:25.370Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "@h4ad/serverless-adapter",
+   "section": "community",
+   "repo": "https://github.com/H4ad/serverless-adapter",
+   "version": "4.4.1",
+   "published": "2026-10-31T18:12:29.333Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">= 4.0.0",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@hey-api/openapi-ts",
+   "section": "community",
+   "repo": "https://heyapi.dev/docs/openapi/typescript/plugins/fastify",
+   "version": "0.99.0",
+   "published": "2026-06-22T06:38:34.730Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@immobiliarelabs/fastify-metrics",
+   "section": "community",
+   "repo": "https://github.com/immobiliare/fastify-metrics",
+   "version": "7.0.0",
+   "published": "2024-11-29T11:06:17.988Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "7.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @immobiliarelabs/fastify-metrics - expected '^5.0.0' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@inaiat/fastify-papr",
+   "section": "community",
+   "repo": "https://github.com/inaiat/fastify-papr",
+   "version": "12.1.0",
+   "published": "2026-05-08T14:46:27.823Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x || 5.x"
+   ],
+   "peer": ">=5.8",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@inferdi/fastify",
+   "section": "community",
+   "repo": "https://github.com/inferdi/inferdi/tree/main/packages/fastify",
+   "version": "7.0.0",
+   "published": "2026-12-09T02:31:25.642Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@jerome1337/fastify-enforce-routes-pattern",
+   "section": "community",
+   "repo": "https://github.com/Jerome1337/fastify-enforce-routes-pattern",
+   "version": "1.0.3",
+   "published": "2025-01-20T10:17:14.075Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">=5.0.0",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@matths/fastify-svelte-view",
+   "section": "community",
+   "repo": "https://github.com/matths/fastify-svelte-view",
+   "version": "1.0.5",
+   "published": "2026-02-19T20:00:17.740Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@melroy89/fastify-mariadb",
+   "section": "community",
+   "repo": "https://github.com/melroy89/fastify-mariadb",
+   "version": "1.2.0",
+   "published": "2026-12-05T15:35:26.303Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "timeout",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-mariadb - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "@mgcrea/fastify-graceful-exit",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/fastify-graceful-exit",
+   "version": "1.2.0",
+   "published": "2024-10-17T14:44:45.810Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@mgcrea/fastify-request-logger",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/fastify-request-logger",
+   "version": "1.9.1",
+   "published": "2025-02-02T20:50:23.237Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@mgcrea/fastify-session",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/fastify-session",
+   "version": "2.4.1",
+   "published": "2024-10-21T12:28:22.618Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "@mgcrea/fastify-session-redis-store",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/fastify-session-redis-store",
+   "version": "1.0.0",
+   "published": "2023-01-10T23:49:57.762Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@mgcrea/fastify-session-sodium-crypto",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/fastify-session-sodium-crypto",
+   "version": "1.2.0",
+   "published": "2024-03-07T15:39:34.227Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.2.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "ERR_INTERNAL_ASSERTION: Unexpected module status 0. Cannot require() ES Module /home/agent/proyectos/fastify6-check/index/probe/node_modules/nanoid/index.js because it is not yet fully loaded. This ma",
+    "added": [
+     "@mgcrea/fastify-session"
+    ]
+   },
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@mgcrea/pino-pretty-compact",
+   "section": "community",
+   "repo": "https://github.com/mgcrea/pino-pretty-compact",
+   "version": "1.6.0",
+   "published": "2026-03-03T15:34:56.740Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "@paymos/fastify",
+   "section": "community",
+   "repo": "https://paymos.io/docs/server-sdks",
+   "version": "1.0.1",
+   "published": "2026-12-09T11:04:13.966Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@pompelmi/fastify-plugin",
+   "section": "community",
+   "repo": "https://github.com/pompelmi/pompelmi/tree/main/packages/fastify-plugin",
+   "version": "0.17.0",
+   "published": "2025-12-03T16:04:23.259Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "@punkish/fastify-better-sqlite3",
+   "section": "community",
+   "repo": "https://github.com/punkish/fastify-better-sqlite3",
+   "version": "2.0.0",
+   "published": "2025-01-10T19:53:26.184Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@scalar/fastify-api-reference",
+   "section": "community",
+   "repo": "https://github.com/scalar/scalar/tree/main/integrations/fastify",
+   "version": "1.88.0",
+   "published": "2026-12-10T12:51:33.253Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.88.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "@stitchapi/fastify",
+   "section": "community",
+   "repo": "https://github.com/rejifald/StitchAPI/tree/main/packages/fastify",
+   "version": "1.0.0-rc.2",
+   "published": "2026-06-21T17:44:50.409Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x || 5.x"
+   ],
+   "peer": "^4.0.0 || ^5.0.0",
+   "next": "1.0.0-rc.9",
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@validex/fastify",
+   "section": "community",
+   "repo": "https://github.com/chiptoma/validex/tree/main/packages/fastify",
+   "version": "1.0.3",
+   "published": "2026-04-13T14:57:52.697Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@yeliex/fastify-problem-details",
+   "section": "community",
+   "repo": "https://github.com/yeliex/fastify-problem-details",
+   "version": "1.4.3",
+   "published": "2026-04-05T07:19:57.716Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.7.4",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "@zrosenbauer/fastify-prisma",
+   "section": "community",
+   "repo": "https://github.com/zrosenbauer/fastify-prisma",
+   "version": "7.0.2",
+   "published": "2026-05-14T23:56:11.908Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "5.x",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "apitally",
+   "section": "community",
+   "repo": "https://github.com/apitally/apitally-js",
+   "version": "1.0.2",
+   "published": "2026-12-09T13:21:56.761Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">=4.10.2 <6",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "1.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "peer-only"
+  },
+  {
+   "name": "arecibo",
+   "section": "community",
+   "repo": "https://github.com/ducktors/arecibo",
+   "version": "5.2.0",
+   "published": "2026-11-28T00:26:48.387Z",
+   "deprecated": null,
+   "ranges": [
+    "^4.0.0 || ^5.0.0 || ^6.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "cls-rtracer",
+   "section": "community",
+   "repo": "https://github.com/puzpuzpuz/cls-rtracer",
+   "version": "2.6.4",
+   "published": "2026-05-09T18:09:41.079Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "elements-fastify",
+   "section": "community",
+   "repo": "https://github.com/rohitsoni1010/elements-fastify",
+   "version": "0.0.1",
+   "published": "2025-12-16T07:52:12.644Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x - 5.x"
+   ],
+   "peer": "^4.0.0 || ^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fast-water",
+   "section": "community",
+   "repo": "https://github.com/tswayne/fast-water",
+   "version": "2.0.0",
+   "published": "2020-01-05T20:18:55.177Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-204",
+   "section": "community",
+   "repo": "https://github.com/Shiva127/fastify-204",
+   "version": "5.0.0",
+   "published": "2024-10-31T10:12:16.365Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "5.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-auto-204 - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-405",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-405",
+   "version": "4.0.1",
+   "published": "2026-10-18T07:58:25.686Z",
+   "deprecated": null,
+   "ranges": [
+    "^5"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-arktype",
+   "section": "community",
+   "repo": "https://github.com/BlairCurrey/fastify-arktype",
+   "version": "0.1.0",
+   "published": "2026-08-30T01:28:23.409Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "fastify-ata",
+   "section": "community",
+   "repo": "https://github.com/ata-core/fastify-ata",
+   "version": "0.12.0",
+   "published": "2026-11-06T16:07:14.621Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.0.0"
+   ],
+   "peer": ">=4.0.0",
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-auth0-verify",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-auth0-verify",
+   "version": "4.1.4",
+   "published": "2026-08-19T08:48:16.829Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-aws-sns",
+   "section": "community",
+   "repo": "https://github.com/gzileni/fastify-aws-sns",
+   "version": "1.0.3",
+   "published": "2022-10-17T15:58:22.420Z",
+   "deprecated": null,
+   "ranges": [
+    "^4.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: index-auto-0 - expected '^4.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-axios",
+   "section": "community",
+   "repo": "https://github.com/davidedantonio/fastify-axios",
+   "version": "1.4.3",
+   "published": "2026-07-29T07:36:48.162Z",
+   "deprecated": null,
+   "ranges": [
+    ">= 2.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-bugsnag",
+   "section": "community",
+   "repo": "https://github.com/ZigaStrgar/fastify-bugsnag",
+   "version": "5.1.2",
+   "published": "2025-10-28T19:51:14.038Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-cacheman",
+   "section": "community",
+   "repo": "https://gitlab.com/aalfiann/fastify-cacheman",
+   "version": "5.1.0",
+   "published": "2026-01-04T18:04:06.248Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-casbin",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-casbin",
+   "version": "4.0.1",
+   "published": "2026-12-11T09:33:24.530Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-casbin-rest",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-casbin-rest",
+   "version": "4.0.1",
+   "published": "2026-09-30T14:53:17.354Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "4.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "version-ok",
+    "error": "FST_ERR_PLUGIN_NOT_PRESENT_IN_INSTANCE: The decorator 'casbin' required by 'fastify-casbin-rest' is not present in Fastify"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-cloudevents",
+   "section": "community",
+   "repo": "https://github.com/smartiniOnGitHub/fastify-cloudevents",
+   "version": "5.1.0",
+   "published": "2026-02-13T17:08:49.360Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-cloudflare-turnstile",
+   "section": "community",
+   "repo": "https://github.com/112RG/fastify-cloudflare-turnstile",
+   "version": "2.0.2",
+   "published": "2024-12-15T07:00:12.409Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-cloudinary",
+   "section": "community",
+   "repo": "https://github.com/Vanilla-IceCream/fastify-cloudinary",
+   "version": "2.0.0",
+   "published": "2024-09-19T06:18:56.615Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-constraints",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-constraints",
+   "version": "2.0.1",
+   "published": "2026-10-16T08:09:40.576Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-custom-healthcheck",
+   "section": "community",
+   "repo": "https://github.com/gkampitakis/fastify-custom-healthcheck",
+   "version": "4.0.0",
+   "published": "2024-12-19T17:35:48.580Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "4.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-decorators",
+   "section": "community",
+   "repo": "https://github.com/L2jLiga/fastify-decorators",
+   "version": "3.16.1",
+   "published": "2024-09-26T16:07:47.311Z",
+   "deprecated": null,
+   "ranges": [
+    "^3.0.0 || ^4.0.0 || ^5.0.0"
+   ],
+   "peer": "^3.0.1 || ^4.0.0 || ^5.0.0",
+   "next": "4.0.0-next.5",
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-disablecache",
+   "section": "community",
+   "repo": "https://github.com/Fdawgs/fastify-disablecache",
+   "version": "5.0.1",
+   "published": "2026-07-12T10:48:18.607Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-favicon",
+   "section": "community",
+   "repo": "https://github.com/smartiniOnGitHub/fastify-favicon",
+   "version": "5.0.0",
+   "published": "2024-09-21T17:12:50.313Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-file-router",
+   "section": "community",
+   "repo": "https://github.com/bhouston/fastify-file-router",
+   "version": "3.2.1",
+   "published": "2026-11-06T20:06:15.553Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-good-sessions",
+   "section": "community",
+   "repo": "https://github.com/Phara0h/fastify-good-sessions",
+   "version": "1.4.4",
+   "published": "2021-11-05T20:31:59.215Z",
+   "deprecated": null,
+   "ranges": [
+    "^3.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.4.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-good-session - expected '^3.0.0' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-graceful-shutdown",
+   "section": "community",
+   "repo": "https://github.com/hemerajs/fastify-graceful-shutdown",
+   "version": "5.0.0",
+   "published": "2025-09-18T18:05:14.490Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-grant",
+   "section": "community",
+   "repo": "https://github.com/simov/fastify-grant",
+   "version": "5.4.8",
+   "published": "2020-11-19T09:55:37.479Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">=3.0.0",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-guard",
+   "section": "community",
+   "repo": "https://github.com/hsynlms/fastify-guard",
+   "version": "3.0.1",
+   "published": "2024-12-22T11:58:51.273Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-healthcheck",
+   "section": "community",
+   "repo": "https://github.com/smartiniOnGitHub/fastify-healthcheck",
+   "version": "5.1.0",
+   "published": "2024-11-09T16:57:18.587Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-http-errors-enhanced",
+   "section": "community",
+   "repo": "https://github.com/ShogunPanda/fastify-http-errors-enhanced",
+   "version": "8.0.1",
+   "published": "2026-10-02T13:44:03.189Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "8.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-http-errors-enhanced - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-http-exceptions",
+   "section": "community",
+   "repo": "https://github.com/bhouston/fastify-http-exceptions",
+   "version": "1.3.2",
+   "published": "2026-09-18T16:55:39.807Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "fastify-http2https",
+   "section": "community",
+   "repo": "https://github.com/lolo32/fastify-http2https",
+   "version": "0.0.3",
+   "published": "2018-12-04T16:09:56.246Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "*",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-https-always",
+   "section": "community",
+   "repo": "https://github.com/mattbishop/fastify-https-always",
+   "version": "2.0.0",
+   "published": "2025-06-16T23:20:30.725Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-i18n",
+   "section": "community",
+   "repo": "https://github.com/Vanilla-IceCream/fastify-i18n",
+   "version": "3.0.0",
+   "published": "2024-09-19T06:06:08.135Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-ip",
+   "section": "community",
+   "repo": "https://github.com/metcoder95/fastify-ip",
+   "version": "2.0.0",
+   "published": "2025-07-20T09:38:53.966Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-json-to-xml",
+   "section": "community",
+   "repo": "https://github.com/Fdawgs/fastify-json-to-xml",
+   "version": "3.0.0",
+   "published": "2025-10-13T10:02:59.262Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-keycloak-adapter",
+   "section": "community",
+   "repo": "https://github.com/yubinTW/fastify-keycloak-adapter",
+   "version": "3.0.2",
+   "published": "2025-04-21T12:48:15.395Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-kubernetes",
+   "section": "community",
+   "repo": "https://github.com/greguz/fastify-kubernetes",
+   "version": "1.0.0",
+   "published": "2025-01-13T12:58:30.423Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-kysely",
+   "section": "community",
+   "repo": "https://github.com/alenap93/fastify-kysely",
+   "version": "2.1.0",
+   "published": "2025-06-15T11:19:05.065Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-lcache",
+   "section": "community",
+   "repo": "https://github.com/denbon05/fastify-lcache",
+   "version": "3.0.8",
+   "published": "2026-09-14T10:17:13.297Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.10.0 <6"
+   ],
+   "peer": ">=4.10.0 <6",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "3.0.8",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: @fastify/lcache - expected '>=4.10.0 <6' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-list-routes",
+   "section": "community",
+   "repo": "https://github.com/chuongtrh/fastify-list-routes",
+   "version": "2.0.0",
+   "published": "2025-02-12T09:53:41.039Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-lm",
+   "section": "community",
+   "repo": "https://github.com/galiprandi/fastify-lm#readme",
+   "version": "1.4.4",
+   "published": "2025-04-01T00:00:26.931Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-log-controller",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-log-controller/",
+   "version": "2.0.1",
+   "published": "2026-10-18T07:55:24.536Z",
+   "deprecated": null,
+   "ranges": [
+    "^5"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-markdown",
+   "section": "community",
+   "repo": "https://github.com/freezestudio/fastify-markdown",
+   "version": "0.5.1",
+   "published": "2026-08-22T07:11:29.223Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-metrics",
+   "section": "community",
+   "repo": "https://gitlab.com/m03geek/fastify-metrics",
+   "version": "15.0.2",
+   "published": "2026-12-09T17:20:35.798Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.0.0"
+   ],
+   "peer": ">=5",
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "15.0.2",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "version-ok",
+    "error": "Error: A metric with the name process_cpu_user_seconds_total has already been registered."
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-mongodb-sanitizer",
+   "section": "community",
+   "repo": "https://github.com/KlemenKozelj/fastify-mongodb-sanitizer",
+   "version": "1.2.5",
+   "published": "2025-02-21T09:00:11.369Z",
+   "deprecated": null,
+   "ranges": [
+    "^4.x || ^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-mongoose-api",
+   "section": "community",
+   "repo": "https://github.com/jeka911/fastify-mongoose-api",
+   "version": "1.2.28",
+   "published": "2025-05-18T19:38:13.234Z",
+   "deprecated": null,
+   "ranges": [
+    "^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-mosquitto-dynsec",
+   "section": "community",
+   "repo": "https://github.com/LuizTakeda/fastify-mosquitto-dynsec",
+   "version": "1.0.0",
+   "published": "2026-09-26T18:52:50.970Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-multilingual",
+   "section": "community",
+   "repo": "https://github.com/guydamato/fastify-multilingual",
+   "version": "1.1.0",
+   "published": "2025-11-17T19:53:22.640Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-no-additional-properties",
+   "section": "community",
+   "repo": "https://github.com/greguz/fastify-no-additional-properties",
+   "version": "3.0.1",
+   "published": "2025-01-24T13:18:09.246Z",
+   "deprecated": null,
+   "ranges": [
+    ">=5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "3.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-no-icon",
+   "section": "community",
+   "repo": "https://github.com/jsumners/fastify-no-icon",
+   "version": "7.0.0",
+   "published": "2024-09-28T09:13:40.003Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-opaque-apake",
+   "section": "community",
+   "repo": "https://github.com/squirrelchat/fastify-opaque-apake",
+   "version": "0.2.0",
+   "published": "2023-04-27T16:22:09.717Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x"
+   ],
+   "peer": ">= 4.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-openapi-docs",
+   "section": "community",
+   "repo": "https://github.com/ShogunPanda/fastify-openapi-docs",
+   "version": "6.0.1",
+   "published": "2026-10-02T13:37:48.896Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-openapi-glue",
+   "section": "community",
+   "repo": "https://github.com/seriousme/fastify-openapi-glue",
+   "version": "4.13.0",
+   "published": "2026-11-27T16:01:48.598Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.0.0",
+    "^4.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-opentelemetry",
+   "section": "community",
+   "repo": "https://github.com/autotelic/fastify-opentelemetry",
+   "version": "1.0.3",
+   "published": "2020-06-11T22:26:10.814Z",
+   "deprecated": null,
+   "ranges": [
+    ">= 2.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.0.3",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "import-error",
+    "sim": "import-error",
+    "error": "Error: fastify-plugin: fastify-opentelemetry - expected '>= 2.0.0' fastify version, '6.0.0-alpha.7' is installed"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-orama",
+   "section": "community",
+   "repo": "https://github.com/mateonunez/fastify-orama",
+   "version": "4.0.0",
+   "published": "2025-06-24T17:37:09.433Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-override",
+   "section": "community",
+   "repo": "https://github.com/matthyk/fastify-override",
+   "version": "2.0.0",
+   "published": "2025-01-16T22:16:23.681Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-param-schema-validation",
+   "section": "community",
+   "repo": "https://github.com/Player1205/fastify-param-schema-validation",
+   "version": "1.0.2",
+   "published": "2026-06-06T08:35:54.218Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-passkit-webservice",
+   "section": "community",
+   "repo": "https://github.com/alexandercerutti/passkit-webservice-toolkit/tree/main/packages/fastify",
+   "version": "1.4.4",
+   "published": "2026-05-01T14:04:51.673Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5.1.0",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "fastify-permissions",
+   "section": "community",
+   "repo": "https://github.com/pckrishnadas88/fastify-permissions",
+   "version": "1.0.4",
+   "published": "2025-07-27T11:23:52.757Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": {
+    "version": "1.0.4",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "loads"
+   },
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-piscina",
+   "section": "community",
+   "repo": "https://github.com/piscinajs/fastify-piscina",
+   "version": "5.0.0",
+   "published": "2023-12-03T11:40:27.871Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-print-routes",
+   "section": "community",
+   "repo": "https://github.com/ShogunPanda/fastify-print-routes",
+   "version": "6.0.1",
+   "published": "2026-10-02T13:43:22.440Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-qs",
+   "section": "community",
+   "repo": "https://github.com/vanodevium/fastify-qs",
+   "version": "5.0.0",
+   "published": "2024-10-10T07:37:40.571Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-racing",
+   "section": "community",
+   "repo": "https://github.com/metcoder95/fastify-racing",
+   "version": "4.0.0",
+   "published": "2026-06-18T08:51:10.879Z",
+   "deprecated": null,
+   "ranges": [
+    ">=3.24.1"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-ravendb",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-ravendb",
+   "version": "2.0.0",
+   "published": "2024-12-10T18:33:25.646Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "5.x",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "2.0.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-ravendb - expected '5.x' fastify version, '6.0.0' is installed",
+    "added": [
+     "ravendb"
+    ]
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-raw-body",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-raw-body",
+   "version": "6.0.3",
+   "published": "2026-10-18T08:10:45.312Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-route-preset",
+   "section": "community",
+   "repo": "https://github.com/inyourtime/fastify-route-preset",
+   "version": "2.0.0",
+   "published": "2026-05-31T03:17:05.977Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-s3-buckets",
+   "section": "community",
+   "repo": "https://github.com/kibertoad/fastify-s3-buckets",
+   "version": "2.0.0",
+   "published": "2024-11-27T12:06:09.148Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-schema-constraint",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-schema-constraint",
+   "version": "4.0.1",
+   "published": "2026-10-18T08:00:19.961Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.0.0"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-ses-mailer",
+   "section": "community",
+   "repo": "https://github.com/KaranHotwani/fastify-ses-mailer",
+   "version": "1.0.1",
+   "published": "2025-12-04T21:13:46.630Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "^5.0.0",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": {
+    "version": "1.0.1",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "loads",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: fastify-ses - expected '5.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-slow-down",
+   "section": "community",
+   "repo": "https://github.com/nearform/fastify-slow-down",
+   "version": "2.0.2",
+   "published": "2026-10-15T10:53:48.936Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": "5.x",
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-split-validator",
+   "section": "community",
+   "repo": "https://github.com/MetCoder95/fastify-split-validator",
+   "version": "5.0.0",
+   "published": "2025-07-17T09:11:56.428Z",
+   "deprecated": null,
+   "ranges": [
+    ">=4"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "ok",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "ok"
+  },
+  {
+   "name": "fastify-sqlite",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-sqlite",
+   "version": "2.0.0",
+   "published": "2026-10-18T09:55:37.718Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-sqlite-typed",
+   "section": "community",
+   "repo": "https://github.com/yoav0gal/fastify-sqlite-typed",
+   "version": "5.0.2",
+   "published": "2025-01-16T13:12:14.958Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-ssr-vite",
+   "section": "community",
+   "repo": "https://github.com/nineohnine/fastify-ssr-vite",
+   "version": "0.0.2",
+   "published": "2022-06-16T04:19:28.428Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "fastify-type-provider-zod",
+   "section": "community",
+   "repo": "https://github.com/turkerdev/fastify-type-provider-zod",
+   "version": "7.0.0",
+   "published": "2026-06-24T00:27:25.196Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": "^5.5.0",
+   "next": null,
+   "status": "peer-only",
+   "brokenNow": false,
+   "peerBlocks": true,
+   "probe": null,
+   "verdict": "peer-only"
+  },
+  {
+   "name": "fastify-user-agent",
+   "section": "community",
+   "repo": "https://github.com/Eomm/fastify-user-agent",
+   "version": "2.0.2",
+   "published": "2026-10-17T17:59:23.171Z",
+   "deprecated": null,
+   "ranges": [
+    "^5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-uws",
+   "section": "community",
+   "repo": "https://github.com/geut/fastify-uws",
+   "version": "2.0.0",
+   "published": "2026-04-18T08:14:29.053Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-web-response",
+   "section": "community",
+   "repo": "https://github.com/erfanium/fastify-web-response",
+   "version": "0.1.2",
+   "published": "2023-12-04T18:22:49.684Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "fastify-xml-body-parser",
+   "section": "community",
+   "repo": "https://github.com/NaturalIntelligence/fastify-xml-body-parser",
+   "version": "3.0.0",
+   "published": "2026-04-13T05:50:46.193Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "i18next-http-middleware",
+   "section": "community",
+   "repo": "https://github.com/i18next/i18next-http-middleware#fastify-usage",
+   "version": "3.11.2",
+   "published": "2026-12-04T12:19:53.280Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": null,
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  },
+  {
+   "name": "mercurius",
+   "section": "community",
+   "repo": "https://mercurius.dev/",
+   "version": "16.14.0",
+   "published": "2026-12-09T11:44:52.492Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "nstats",
+   "section": "community",
+   "repo": "https://github.com/Phara0h/nstats",
+   "version": "7.1.1",
+   "published": "2026-01-06T16:07:36.371Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "oas-fastify",
+   "section": "community",
+   "repo": "https://github.com/ahmadnassri/node-oas-fastify",
+   "version": "3.1.0",
+   "published": "2023-09-14T18:24:21.827Z",
+   "deprecated": null,
+   "ranges": [
+    "4.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": true,
+   "peerBlocks": false,
+   "probe": {
+    "version": "3.1.0",
+    "tested": "2026-12-11",
+    "fastify": "6.0.0-alpha.7",
+    "real": "version-ok",
+    "sim": "mismatch",
+    "error": "mismatch: fastify-plugin: oas-fastify - expected '4.x' fastify version, '6.0.0' is installed"
+   },
+   "verdict": "breaks"
+  },
+  {
+   "name": "pubsub-http-handler",
+   "section": "community",
+   "repo": "https://github.com/simenandre/pubsub-http-handler",
+   "version": "6.1.0",
+   "published": "2026-02-23T14:02:29.039Z",
+   "deprecated": null,
+   "ranges": [
+    "5.x"
+   ],
+   "peer": null,
+   "next": null,
+   "status": "breaks",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "breaks"
+  },
+  {
+   "name": "validonce",
+   "section": "community",
+   "repo": "https://validonce.metatoy.com/docs/getting-started-fastify",
+   "version": "0.7.0",
+   "published": "2026-12-05T21:39:20.432Z",
+   "deprecated": null,
+   "ranges": [],
+   "peer": ">=5.0.0",
+   "next": null,
+   "status": "unchecked",
+   "brokenNow": false,
+   "peerBlocks": false,
+   "probe": null,
+   "verdict": "unchecked"
+  }
+ ]
+}

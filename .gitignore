@@ -1,1 +1,4 @@
 node_modules/
+index/probe/node_modules/
+index/probe/package-lock.json
+data/watch-changes.md
