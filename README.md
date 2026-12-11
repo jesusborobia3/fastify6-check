@@ -61,10 +61,13 @@ False positives are possible if a plugin has an unrelated `fastify: '…'` strin
 
 First run (11 Dec 2026, `fastify@6.0.0-alpha.7`): 52 of 60 core plugins and 74 of 122 community plugins declare a range that excludes 6.0.0. Six community plugins already exclude Fastify 5. In a load test of 44 plugins, every one of the 32 that the static scan marks as `BREAKS` threw `FST_ERR_PLUGIN_VERSION_MISMATCH` on the simulated 6.0.0.
 
+The table is published at <https://jesusborobia3.github.io/fastify6-check/>, with one anchor per plugin (`#fastify-cors` for `@fastify/cors`; the CLI prints that link for every plugin that breaks) and an [RSS feed](https://jesusborobia3.github.io/fastify6-check/feed.xml) of verdict changes between weekly runs, for example when a community plugin ships a release that accepts Fastify 6.
+
 ```sh
 node index/build.js          # static scan -> data/index.json
 node index/probe.js --limit 20   # load test (needs Node 22) -> data/probe.json
 node index/build.js          # merge
+node index/site.js           # -> site/
 ```
 
 ## License

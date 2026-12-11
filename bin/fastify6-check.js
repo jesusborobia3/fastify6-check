@@ -43,6 +43,10 @@ function depLine (dir, name) {
   } catch { return 1 }
 }
 
+const INDEX = 'https://jesusborobia3.github.io/fastify6-check/'
+// Same anchor as index/site.js: "@fastify/cors" -> "#fastify-cors". Only plugins in Ecosystem.md have a row.
+const indexUrl = (name) => INDEX + '#' + String(name).replace(/^@/, '').replace(/[^A-Za-z0-9._-]+/g, '-')
+
 const esc = (s) => String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A')
 
 function render (res, o) {
@@ -69,11 +73,12 @@ function render (res, o) {
       out.push('')
       out.push(`${p.status.toUpperCase().padEnd(9)} ${p.name}@${p.version}${p.direct ? '' : '  (transitive: ' + p.dir + ')'}`)
       for (const i of p.issues) out.push(`  ${i.level}: ${i.message}${i.at ? `  [${i.at.file}:${i.at.line}]` : ''}`)
+      if (p.status === 'breaks' || p.status === 'peer-only') out.push(`  index: ${indexUrl(p.name)}`)
       if (o.all && !p.issues.length) out.push(`  declares ${p.ranges.map((r) => r.range).join(', ') || '(nothing)'}`)
     }
     if (breaks.length) {
       out.push('')
-      out.push('Fix: upgrade each plugin to a release that declares Fastify 6, or replace it. Index: https://jesusborobia3.github.io/fastify6-check/')
+      out.push('Fix: upgrade each plugin to a release that declares Fastify 6, or replace it. Index of the Ecosystem.md plugins: ' + INDEX)
     }
   }
   return out.join('\n')

@@ -24,12 +24,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Keep the previous index (for the RSS of changes)
+        run: cp data/index.json /tmp/old-index.json || true
       - name: Static scan of Ecosystem.md
         run: node index/build.js
       - name: Load test against fastify@next (real and simulated 6.0.0)
         run: node index/probe.js --max-minutes 90
       - name: Merge load test
         run: node index/build.js
+      - name: Record verdict changes
+        run: node index/events.js /tmp/old-index.json data/index.json
       - name: Watch upstream
         run: node index/watch.js
       - name: Open an issue if upstream changed

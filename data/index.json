@@ -1720,7 +1720,7 @@
     "fastify": "6.0.0-alpha.7",
     "real": "import-error",
     "sim": "import-error",
-    "error": "ERR_INTERNAL_ASSERTION: Unexpected module status 0. Cannot require() ES Module /home/agent/proyectos/fastify6-check/index/probe/node_modules/nanoid/index.js because it is not yet fully loaded. This ma",
+    "error": "ERR_INTERNAL_ASSERTION: Unexpected module status 0. Cannot require() ES Module node_modules/nanoid/index.js because it is not yet fully loaded. This ma",
     "added": [
      "@mgcrea/fastify-session"
     ]

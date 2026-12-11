@@ -61,7 +61,7 @@ function probeOne (p, fastifyVersion) {
     res = run(p.name)
   }
   const extra = pkgs.slice(2)
-  return { ...base, fastify: res.fastify || fastifyVersion, real: res.real, sim: res.sim, ...(res.error ? { error: res.error.split('\n')[0].slice(0, 200) } : {}), ...(extra.length ? { added: extra } : {}) }
+  return { ...base, fastify: res.fastify || fastifyVersion, real: res.real, sim: res.sim, ...(res.error ? { error: res.error.split('\n')[0].replace(/(\/[^\s'"]*)?\/node_modules\//g, 'node_modules/').slice(0, 200) } : {}), ...(extra.length ? { added: extra } : {}) }
 }
 
 function main () {
