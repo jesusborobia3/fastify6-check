@@ -1,0 +1,24 @@
+name: Fastify 6 plugin check
+description: Annotates the Fastify plugins in node_modules that will throw FST_ERR_PLUGIN_VERSION_MISMATCH on Fastify 6 or break npm install.
+branding:
+  icon: package
+  color: gray-dark
+inputs:
+  path:
+    description: Directory that contains package.json and node_modules (run npm ci first)
+    default: .
+  target:
+    description: Fastify version to check against
+    default: 6.0.0
+  fail-on:
+    description: error, warning or none
+    default: none
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        F6C_PATH: ${{ inputs.path }}
+        F6C_TARGET: ${{ inputs.target }}
+        F6C_FAIL_ON: ${{ inputs.fail-on }}
+      run: node "$GITHUB_ACTION_PATH/bin/fastify6-check.js" "$F6C_PATH" --target "$F6C_TARGET" --format github --fail-on "$F6C_FAIL_ON"

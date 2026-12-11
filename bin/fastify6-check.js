@@ -1,0 +1,94 @@
+#!/usr/bin/env node
+'use strict'
+const fs = require('fs')
+const path = require('path')
+const { scan } = require('../src/scan')
+
+const HELP = `fastify6-check [dir] [options]
+
+Reads the Fastify plugins installed in <dir>/node_modules and tells you which
+ones will refuse to register on Fastify 6 (FST_ERR_PLUGIN_VERSION_MISMATCH)
+or will make npm install fail (peer range).
+
+  --target <version>   Fastify version to check against (default 6.0.0)
+  --format <f>         text (default), json or github
+  --fail-on <level>    error, warning or none (default none)
+  --all                also list plugins that are fine
+  -h, --help
+`
+
+function parseArgs (argv) {
+  const o = { dir: '.', target: '6.0.0', format: 'text', failOn: 'none', all: false }
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i]
+    if (a === '-h' || a === '--help') o.help = true
+    else if (a === '--target') o.target = argv[++i]
+    else if (a === '--format') o.format = argv[++i]
+    else if (a === '--fail-on') o.failOn = argv[++i]
+    else if (a === '--all') o.all = true
+    else if (a.startsWith('-')) throw new Error('unknown option ' + a)
+    else o.dir = a
+  }
+  if (!['text', 'json', 'github'].includes(o.format)) throw new Error('bad --format')
+  if (!['error', 'warning', 'none'].includes(o.failOn)) throw new Error('bad --fail-on')
+  if (!/^\d+\.\d+\.\d+/.test(o.target)) throw new Error('bad --target')
+  return o
+}
+
+function depLine (dir, name) {
+  try {
+    const lines = fs.readFileSync(path.join(dir, 'package.json'), 'utf8').split('\n')
+    const i = lines.findIndex((l) => l.includes(`"${name}"`))
+    return i >= 0 ? i + 1 : 1
+  } catch { return 1 }
+}
+
+const esc = (s) => String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A')
+
+function render (res, o) {
+  const shown = res.plugins.filter((p) => o.all || p.issues.length)
+  if (o.format === 'json') return JSON.stringify({ ...res, plugins: o.all ? res.plugins : shown }, null, 2)
+  const out = []
+  if (o.format === 'github') {
+    for (const p of shown) {
+      for (const i of p.issues) {
+        const file = path.join(o.dir, 'package.json').replace(/^\.\//, '')
+        const where = p.direct ? `file=${file},line=${depLine(o.dir, p.name)},` : `file=${file},`
+        const via = p.direct ? '' : ` (installed as a dependency of another package, in ${p.dir})`
+        out.push(`::${i.level} ${where}title=${esc(p.name + ' ' + p.version)}::${esc(i.message + via)}`)
+      }
+    }
+  }
+  const breaks = res.plugins.filter((p) => p.status === 'breaks')
+  const peer = res.plugins.filter((p) => p.status === 'peer-only')
+  out.push(`Fastify installed: ${res.fastify || 'none'} · target: ${res.target}`)
+  out.push(`${res.plugins.length} Fastify plugins found: ${breaks.length} break, ${peer.length} only conflict on the peer range, ` +
+    `${res.plugins.filter((p) => p.status === 'ok').length} ok, ${res.plugins.filter((p) => p.status === 'unchecked').length} declare no Fastify range`)
+  if (o.format === 'text') {
+    for (const p of shown) {
+      out.push('')
+      out.push(`${p.status.toUpperCase().padEnd(9)} ${p.name}@${p.version}${p.direct ? '' : '  (transitive: ' + p.dir + ')'}`)
+      for (const i of p.issues) out.push(`  ${i.level}: ${i.message}${i.at ? `  [${i.at.file}:${i.at.line}]` : ''}`)
+      if (o.all && !p.issues.length) out.push(`  declares ${p.ranges.map((r) => r.range).join(', ') || '(nothing)'}`)
+    }
+    if (breaks.length) {
+      out.push('')
+      out.push('Fix: upgrade each plugin to a release that declares Fastify 6, or replace it. Index: https://jesusborobia3.github.io/fastify6-check/')
+    }
+  }
+  return out.join('\n')
+}
+
+function main () {
+  let o
+  try { o = parseArgs(process.argv.slice(2)) } catch (e) { console.error(e.message + '\n\n' + HELP); process.exit(2) }
+  if (o.help) { console.log(HELP); return }
+  let res
+  try { res = scan(o.dir, { target: o.target }) } catch (e) { console.error('fastify6-check: ' + e.message); process.exit(2) }
+  console.log(render(res, o))
+  const lv = res.plugins.flatMap((p) => p.issues.map((i) => i.level))
+  if ((o.failOn === 'error' && lv.includes('error')) || (o.failOn === 'warning' && lv.length)) process.exit(1)
+}
+
+if (require.main === module) main()
+module.exports = { parseArgs, render }

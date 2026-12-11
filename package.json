@@ -1,0 +1,12 @@
+{
+  "name": "fastify6-check",
+  "version": "0.1.0",
+  "description": "Find the Fastify plugins in your node_modules that will refuse to register on Fastify 6 (FST_ERR_PLUGIN_VERSION_MISMATCH) or break npm install.",
+  "bin": { "fastify6-check": "bin/fastify6-check.js" },
+  "main": "src/scan.js",
+  "files": ["bin", "src", "action.yml", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["fastify", "fastify6", "fastify-plugin", "migration", "upgrade", "compatibility", "github-action"],
+  "license": "MIT"
+}
