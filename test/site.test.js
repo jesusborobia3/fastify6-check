@@ -49,6 +49,7 @@ test('anchor matches the CLI link', () => {
 })
 
 test('cleanError strips local paths', () => {
+  assert.strictEqual(cleanError("ERR_MODULE_NOT_FOUND: Cannot find module 'node_modules/x/dist/plugin.js' imported from /home/runner/work/f/f/index/pr"), "ERR_MODULE_NOT_FOUND: Cannot find module 'node_modules/x/dist/plugin.js' imported from <path>")
   assert.strictEqual(cleanError('Cannot require /home/agent/x/probe/node_modules/nanoid/index.js'), 'Cannot require node_modules/nanoid/index.js')
 })
 

@@ -42,7 +42,8 @@ function anchor (name) {
 
 // Probe errors can carry the absolute path of the machine that ran them.
 function cleanError (e) {
-  return String(e || '').replace(/(\/[^\s'"]*)?\/node_modules\//g, 'node_modules/').slice(0, 220)
+  return String(e || '').replace(/(\/[^\s'"]*)?\/node_modules\//g, 'node_modules/')
+    .replace(/\/(?:home|tmp|Users|root|var|private)\/[^\s'"]*/g, '<path>').slice(0, 220)
 }
 
 function age (iso, now) {
