@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:53:22.591Z",
+ "generated": "2026-12-12T15:26:46.534Z",
  "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
  "target": "6.0.0",
  "fastifyLatest": "5.12.9",
@@ -716,8 +716,8 @@
    "name": "@fastify/multipart",
    "section": "core",
    "repo": "https://github.com/fastify/fastify-multipart",
-   "version": "10.1.9",
-   "published": "2026-11-16T11:11:17.996Z",
+   "version": "10.1.10",
+   "published": "2026-12-12T09:04:37.520Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -728,8 +728,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "10.1.9",
-    "tested": "2026-12-11",
+    "version": "10.1.10",
+    "tested": "2026-12-12",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",
@@ -1651,8 +1651,8 @@
    "name": "@clerk/fastify",
    "section": "community",
    "repo": "https://github.com/clerk/javascript/tree/main/packages/fastify",
-   "version": "3.1.118",
-   "published": "2026-12-11T18:08:14.000Z",
+   "version": "3.1.119",
+   "published": "2026-12-11T22:48:32.120Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -1663,8 +1663,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "3.1.118",
-    "tested": "2026-12-11",
+    "version": "3.1.119",
+    "tested": "2026-12-12",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",

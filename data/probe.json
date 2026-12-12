@@ -198,8 +198,8 @@
    "error": "mismatch: fastify-plugin: crudify-mongo - expected '4.x || 5.x' fastify version, '6.0.0' is installed"
   },
   "@clerk/fastify": {
-   "version": "3.1.118",
-   "tested": "2026-12-11",
+   "version": "3.1.119",
+   "tested": "2026-12-12",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -421,8 +421,8 @@
    "error": "mismatch: fastify-plugin: @fastify/mongodb - expected '5.x' fastify version, '6.0.0' is installed"
   },
   "@fastify/multipart": {
-   "version": "10.1.9",
-   "tested": "2026-12-11",
+   "version": "10.1.10",
+   "tested": "2026-12-12",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -1495,5 +1495,5 @@
   }
  },
  "fastify": "6.0.0-alpha.7",
- "updated": "2026-12-11T20:53:09.768Z"
+ "updated": "2026-12-12T15:26:42.945Z"
 }
