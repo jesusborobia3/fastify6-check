@@ -51,7 +51,7 @@ const esc = (s) => String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(
 
 // Keep untrusted package metadata as plain Markdown table-cell text.
 const mdCell = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  .replace(/[\r\n]+/g, ' ').replace(/[\\|\x60*_\[\]]/g, '\\function render (res, o) {')
+  .replace(/[\r\n]+/g, ' ').replace(/[\\|\x60*_\[\]]/g, '\\$&')
 
 function renderMarkdown (shown) {
   const out = [
