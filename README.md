@@ -20,6 +20,7 @@ It also flags:
 ```sh
 npx fastify6-check            # scans ./node_modules
 npx fastify6-check path/to/app --format json
+npx fastify6-check path/to/app --format markdown --all
 npx fastify6-check --target 6.1.0 --fail-on error
 ```
 

@@ -141,3 +141,22 @@ test('declaredRanges falls back to peerDependencies.fastify for runtime metadata
     fs.rmSync(root, { recursive: true, force: true })
   }
 })
+
+test('cli: markdown reports incompatible plugins and includes compatible plugins with --all', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'f6c-md-'))
+  try {
+    fs.writeFileSync(path.join(root, 'package.json'), JSON.stringify({ name: 'app', dependencies: { 'plugin-five': '1', '@scope/plugin-wide': '1' } }))
+    pkg(root, 'node_modules/plugin-five', { name: 'plugin-five', version: '2.0.0', dependencies: { 'fastify-plugin': '^5' } }, { 'index.js': fp('5.x') })
+    pkg(root, 'node_modules/@scope/plugin-wide', { name: '@scope/plugin-wide', version: '1.0.0', dependencies: { 'fastify-plugin': '^5' } }, { 'index.js': fp('5.x || 6.x') })
+    const args = [CLI, root, '--format', 'markdown']
+    const md = execFileSync(process.execPath, args, { encoding: 'utf8' })
+    assert.match(md, /^\| Plugin \| Installed version \| Declared range \| Verdict \| Index \|/m)
+    assert.ok(md.includes('| plugin-five | 2.0.0 | 5.x | breaks | [Index](https://jesusborobia3.github.io/fastify6-check/#plugin-five) |'))
+    assert.doesNotMatch(md, /plugin-wide/)
+    const all = execFileSync(process.execPath, [...args, '--all'], { encoding: 'utf8' })
+    assert.ok(all.includes('| @scope/plugin-wide | 1.0.0 | 5.x \\|\\| 6.x | ok | [Index](https://jesusborobia3.github.io/fastify6-check/#scope-plugin-wide) |'))
+    assert.strictEqual(spawnSync(process.execPath, [...args, '--fail-on', 'error']).status, 1)
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
+})
