@@ -131,8 +131,8 @@
    "error": "mismatch: fastify-plugin: @fastify/circuit-breaker - expected '5.x' fastify version, '6.0.0' is installed"
   },
   "@fastify/compress": {
-   "version": "9.3.1",
-   "tested": "2026-12-11",
+   "version": "9.4.2",
+   "tested": "2026-12-13",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -576,8 +576,8 @@
    "error": "mismatch: fastify-plugin: @fastify/session - expected '5.x' fastify version, '6.0.0' is installed"
   },
   "@fastify/sse": {
-   "version": "0.6.3",
-   "tested": "2026-12-11",
+   "version": "0.6.4",
+   "tested": "2026-12-13",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -927,8 +927,8 @@
    "sim": "loads"
   },
   "cls-rtracer": {
-   "version": "2.6.4",
-   "tested": "2026-12-11",
+   "version": "3.0.0",
+   "tested": "2026-12-13",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "loads"
@@ -1495,5 +1495,5 @@
   }
  },
  "fastify": "6.0.0-alpha.7",
- "updated": "2026-12-12T15:26:42.945Z"
+ "updated": "2026-12-13T18:18:50.390Z"
 }
