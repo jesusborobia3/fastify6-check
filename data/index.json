@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T18:18:52.950Z",
+ "generated": "2026-12-16T00:36:09.632Z",
  "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
  "target": "6.0.0",
- "fastifyLatest": "5.12.9",
+ "fastifyLatest": "5.12.10",
  "fastifyNext": "6.0.0-alpha.7",
  "summary": {
   "core:breaks": 52,
@@ -1446,8 +1446,8 @@
    "name": "@fastify/vite",
    "section": "core",
    "repo": "https://github.com/fastify/fastify-vite",
-   "version": "10.0.0",
-   "published": "2026-07-29T18:16:24.289Z",
+   "version": "10.1.1",
+   "published": "2026-12-14T19:07:26.823Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -1458,8 +1458,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "10.0.0",
-    "tested": "2026-12-11",
+    "version": "10.1.1",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",
@@ -1651,8 +1651,8 @@
    "name": "@clerk/fastify",
    "section": "community",
    "repo": "https://github.com/clerk/javascript/tree/main/packages/fastify",
-   "version": "3.1.119",
-   "published": "2026-12-11T22:48:32.120Z",
+   "version": "3.1.120",
+   "published": "2026-12-15T17:15:46.159Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -1663,8 +1663,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "3.1.119",
-    "tested": "2026-12-12",
+    "version": "3.1.120",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",
@@ -1945,8 +1945,8 @@
    "name": "@inferdi/fastify",
    "section": "community",
    "repo": "https://github.com/inferdi/inferdi/tree/main/packages/fastify",
-   "version": "7.0.0",
-   "published": "2026-12-09T02:31:25.642Z",
+   "version": "7.0.1",
+   "published": "2026-12-15T01:48:16.048Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -1957,8 +1957,8 @@
    "brokenNow": false,
    "peerBlocks": true,
    "probe": {
-    "version": "7.0.0",
-    "tested": "2026-12-11",
+    "version": "7.0.1",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",
@@ -2259,8 +2259,8 @@
    "name": "@scalar/fastify-api-reference",
    "section": "community",
    "repo": "https://github.com/scalar/scalar/tree/main/integrations/fastify",
-   "version": "1.88.0",
-   "published": "2026-12-10T12:51:33.253Z",
+   "version": "1.88.1",
+   "published": "2026-12-15T14:15:42.383Z",
    "deprecated": null,
    "ranges": [],
    "peer": null,
@@ -2269,8 +2269,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "1.88.0",
-    "tested": "2026-12-11",
+    "version": "1.88.1",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "loads"
@@ -4407,8 +4407,8 @@
    "name": "mercurius",
    "section": "community",
    "repo": "https://mercurius.dev/",
-   "version": "16.14.2",
-   "published": "2026-12-11T18:02:12.671Z",
+   "version": "16.14.3",
+   "published": "2026-12-15T12:51:17.291Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -4419,8 +4419,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "16.14.2",
-    "tested": "2026-12-11",
+    "version": "16.14.3",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "version-ok",
     "sim": "mismatch",
@@ -4510,8 +4510,8 @@
    "name": "validonce",
    "section": "community",
    "repo": "https://validonce.metatoy.com/docs/getting-started-fastify",
-   "version": "0.7.0",
-   "published": "2026-12-05T21:39:20.432Z",
+   "version": "0.8.0",
+   "published": "2026-12-15T00:33:18.995Z",
    "deprecated": null,
    "ranges": [],
    "peer": ">=5.0.0",
@@ -4520,8 +4520,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "0.7.0",
-    "tested": "2026-12-11",
+    "version": "0.8.0",
+    "tested": "2026-12-16",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "loads"

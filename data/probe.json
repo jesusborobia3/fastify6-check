@@ -198,8 +198,8 @@
    "error": "mismatch: fastify-plugin: crudify-mongo - expected '4.x || 5.x' fastify version, '6.0.0' is installed"
   },
   "@clerk/fastify": {
-   "version": "3.1.119",
-   "tested": "2026-12-12",
+   "version": "3.1.120",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -241,8 +241,8 @@
    ]
   },
   "@scalar/fastify-api-reference": {
-   "version": "1.88.0",
-   "tested": "2026-12-11",
+   "version": "1.88.1",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "loads"
@@ -658,8 +658,8 @@
    "error": "mismatch: fastify-plugin: @fastify/view - expected '5.x' fastify version, '6.0.0' is installed"
   },
   "@fastify/vite": {
-   "version": "10.0.0",
-   "tested": "2026-12-11",
+   "version": "10.1.1",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -797,8 +797,8 @@
    ]
   },
   "@inferdi/fastify": {
-   "version": "7.0.0",
-   "tested": "2026-12-11",
+   "version": "7.0.1",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "mismatch",
@@ -1460,8 +1460,8 @@
    "sim": "loads"
   },
   "mercurius": {
-   "version": "16.14.2",
-   "tested": "2026-12-11",
+   "version": "16.14.3",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "version-ok",
    "sim": "mismatch",
@@ -1487,13 +1487,13 @@
    "error": "mismatch: fastify-plugin: pubsub-http-handler - expected '5.x' fastify version, '6.0.0' is installed"
   },
   "validonce": {
-   "version": "0.7.0",
-   "tested": "2026-12-11",
+   "version": "0.8.0",
+   "tested": "2026-12-16",
    "fastify": "6.0.0-alpha.7",
    "real": "loads",
    "sim": "loads"
   }
  },
  "fastify": "6.0.0-alpha.7",
- "updated": "2026-12-13T18:18:50.390Z"
+ "updated": "2026-12-16T00:36:05.335Z"
 }
