@@ -13,15 +13,16 @@ That means trying the alpha won't show you the problem. This tool reads the rang
 It also flags:
 
 - plugins whose range already excludes the Fastify you have installed. These throw today: `oas-fastify` and `fastify-aws-sns` still declare `4.x` and fail on Fastify 5.12.8, even though both are still listed in the official ecosystem page;
-- plugins whose `peerDependencies.fastify` excludes 6, which makes `npm install` fail with `ERESOLVE`.
+- plugins whose `peerDependencies.fastify` excludes 6, which makes `npm install` fail with `ERESOLVE`;
+- media type keys in your own `body.content` and `response[code].content` schemas that Fastify 6 rejects at startup, or that Fastify 5 ignores today (see [below](#media-type-keys)).
 
 ## Usage
 
 ```sh
-npx fastify6-check            # scans ./node_modules
-npx fastify6-check path/to/app --format json
-npx fastify6-check path/to/app --format markdown --all
-npx fastify6-check --target 6.1.0 --fail-on error
+npx github:jesusborobia3/fastify6-check            # scans ./node_modules
+npx github:jesusborobia3/fastify6-check path/to/app --format json
+npx github:jesusborobia3/fastify6-check path/to/app --format markdown --all
+npx github:jesusborobia3/fastify6-check --target 6.1.0 --fail-on error
 ```
 
 You need Node 18 or newer. It has no dependencies and works with npm, yarn and pnpm layouts. Transitive plugins are reported too.
@@ -35,6 +36,23 @@ You need Node 18 or newer. It has no dependencies and works with npm, yarn and p
 
 `OK` only means Fastify will agree to load the plugin. It says nothing about the API changes in Fastify 6.
 
+## Media type keys
+
+The [V6 migration guide](https://github.com/fastify/fastify/blob/main/docs/Guides/Migration-Guide-V6.md) has one breaking change so far: the keys of per-content-type schemas. It is on Fastify's `main` and not in `6.0.0-alpha.7`. Part of it matters on Fastify 5 too, because a key that isn't written in its exact form is ignored without an error. I ran each case on 5.12.10 and on `main` (20 Dec 2026), sending `application/json`:
+
+| Key | Fastify 5.12.10 | Fastify `main` |
+|---|---|---|
+| `application/json; charset=utf-8`, `Application/JSON` | Ignored: the body is not validated, and the response schema is not applied | Applied |
+| `*/*` in a body | Ignored | Throws at startup |
+| `*/*` in a response | Applied | Applied |
+| `application/*`, `image/*` | Ignored | Throws at startup |
+| `json` | Ignored | Throws at startup |
+| `application/json` and `Application/JSON` together | Only the exact one is used | Throws at startup |
+
+The usual case is a wildcard written for the OpenAPI docs, such as `'image/*'` on a route that returns files. List the exact types instead.
+
+The check reads object literals in your `.js` and `.ts` files, outside `node_modules`, `dist`, `build` and tests. It does not follow variables, spreads or schemas built by a function. Keys that Fastify 6 rejects are errors, and keys that it starts applying are warnings; both count for `--fail-on`.
+
 ## GitHub Action
 
 ```yaml
@@ -44,7 +62,7 @@ You need Node 18 or newer. It has no dependencies and works with npm, yarn and p
     fail-on: none   # error | warning | none
 ```
 
-Each problem shows up as an annotation on the line of `package.json` that declares the plugin.
+Each plugin problem shows up as an annotation on the line of `package.json` that declares it, and each media type key on its own line.
 
 ## How it works
 

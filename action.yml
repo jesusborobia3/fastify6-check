@@ -1,5 +1,5 @@
 name: Fastify 6 plugin check
-description: Annotates the Fastify plugins in node_modules that will throw FST_ERR_PLUGIN_VERSION_MISMATCH on Fastify 6 or break npm install.
+description: Finds the Fastify plugins and schema media type keys in your app that will fail on Fastify 6, and annotates them.
 branding:
   icon: package
   color: gray-dark
