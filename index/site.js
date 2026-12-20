@@ -103,6 +103,8 @@ table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;pad
 .st{padding:.1em .4em;border-radius:3px;white-space:nowrap}.ok{background:#d9f2d9}.peer-only{background:#fff1c2}.unchecked{background:#eee}.breaks{background:#f7c6c6}
 .flag{color:#b00;font-size:85%}.nx{color:#06c;font-size:85%}.muted{color:#777}.err{color:#8a5a00;word-break:break-word}
 button{margin:.1em;cursor:pointer}button.on{font-weight:bold}tr:target{outline:2px solid #36c}input,select{padding:.3em}code{font-size:90%}
+/* phones: one card per row instead of a table wider than the screen */
+@media (max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr[hidden]{display:none}tr{border-bottom:1px solid #8886;padding:.6em 0}td,td.n,td.num{border:0;padding:.1em 0;text-align:left;overflow-wrap:anywhere}td:empty{display:none}td:nth-child(4):not(:empty)::before{content:"Declared range: ";font-size:85%;opacity:.7}td:nth-child(5):not(:empty)::before{content:"peerDependencies.fastify: ";font-size:85%;opacity:.7}td:nth-child(6):not(:empty)::before{content:"Load test: ";font-size:85%;opacity:.7}}
 </style></head><body>
 <h1>Fastify 6 plugin check</h1>
 <p>While Fastify 6 is in alpha, plugins that declare <code>fastify: '5.x'</code> load anyway
@@ -120,8 +122,8 @@ Load-tested so far: ${tested}; ${confirmed} threw the mismatch error as predicte
 Check your own app: <code>npx github:jesusborobia3/fastify6-check</code> or the <a href="${REPO}#github-action">GitHub Action</a>.
 Wrong row? <a href="${REPO}/issues">Open an issue</a>. · <a href="feed.xml">RSS of changes</a> · <a href="index.json">JSON</a></small></p>
 ${recent ? `<h2>Recent changes</h2><ul>${recent}</ul>` : ''}
-<p>${vbtn} <select id="sec"><option value="all">core + community</option><option value="core">core</option><option value="community">community</option></select>
-<input id="q" type="search" placeholder="Filter by name"></p>
+<p>${vbtn} <select id="sec" aria-label="Section"><option value="all">core + community</option><option value="core">core</option><option value="community">community</option></select>
+<input id="q" type="search" placeholder="Filter by name" aria-label="Filter by name"></p>
 <table><thead><tr><th>Plugin</th><th>Section</th><th>Verdict</th><th>Declared range</th><th>peerDependencies.fastify</th><th>Load test</th></tr></thead>
 <tbody>
 ${plugins.map((p) => row(p, now)).join('\n')}
