@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:08:50.568Z",
+ "generated": "2026-12-22T11:53:49.383Z",
  "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
  "target": "6.0.0",
  "fastifyLatest": "5.12.10",
@@ -616,8 +616,8 @@
    "name": "@fastify/jwt",
    "section": "core",
    "repo": "https://github.com/fastify/fastify-jwt",
-   "version": "10.2.9",
-   "published": "2026-11-23T15:29:32.658Z",
+   "version": "10.2.10",
+   "published": "2026-12-22T10:28:17.614Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -628,8 +628,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "10.2.9",
-    "tested": "2026-12-11",
+    "version": "10.2.10",
+    "tested": "2026-12-22",
     "fastify": "6.0.0-alpha.7",
     "real": "version-ok",
     "sim": "mismatch",
@@ -920,8 +920,8 @@
    "name": "@fastify/rate-limit",
    "section": "core",
    "repo": "https://github.com/fastify/fastify-rate-limit",
-   "version": "11.3.0",
-   "published": "2026-11-20T18:38:25.058Z",
+   "version": "11.3.1",
+   "published": "2026-12-21T08:19:03.571Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -932,8 +932,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "11.3.0",
-    "tested": "2026-12-11",
+    "version": "11.3.1",
+    "tested": "2026-12-22",
     "fastify": "6.0.0-alpha.7",
     "real": "loads",
     "sim": "mismatch",
@@ -3536,8 +3536,8 @@
    "name": "fastify-mongoose-api",
    "section": "community",
    "repo": "https://github.com/jeka911/fastify-mongoose-api",
-   "version": "1.2.28",
-   "published": "2025-05-18T19:38:13.234Z",
+   "version": "1.2.29",
+   "published": "2026-12-20T15:08:45.781Z",
    "deprecated": null,
    "ranges": [
     "^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0"
@@ -3548,8 +3548,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "1.2.28",
-    "tested": "2026-12-11",
+    "version": "1.2.29",
+    "tested": "2026-12-22",
     "fastify": "6.0.0-alpha.7",
     "real": "version-ok",
     "sim": "mismatch",
