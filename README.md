@@ -25,7 +25,11 @@ npx github:jesusborobia3/fastify6-check path/to/app --format markdown --all
 npx github:jesusborobia3/fastify6-check --target 6.1.0 --fail-on error
 ```
 
-You need Node 18 or newer. It has no dependencies and works with npm, yarn and pnpm layouts. Transitive plugins are reported too.
+You need Node 18 or newer. It has no dependencies and works with npm, Yarn and pnpm installs that use `node_modules`. Transitive plugins are reported too.
+
+With Yarn Plug'n'Play (`.pnp.cjs` but no `node_modules`), the check exits with code 2.
+To run it, set [`nodeLinker: node-modules`](https://yarnpkg.com/configuration/yarnrc#nodeLinker) in `.yarnrc.yml` and run `yarn install`.
+[`yarn unplug`](https://yarnpkg.com/cli/unplug) only unpacks selected packages; it doesn't create the `node_modules` tree the check needs.
 
 | Status | Meaning |
 |---|---|
