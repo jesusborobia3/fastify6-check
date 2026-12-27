@@ -95,6 +95,29 @@ test('cli: text, json, github and exit codes', () => {
   assert.strictEqual(spawnSync(process.execPath, [CLI, os.tmpdir() + '/nope-f6c']).status, 2)
 })
 
+test('cli: suggest the Yarn node-modules linker only for PnP without node_modules', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'f6c-pnp-'))
+  const run = () => spawnSync(process.execPath, [CLI, root, '--format', 'json'], { encoding: 'utf8' })
+  try {
+    const missing = run()
+    assert.strictEqual(missing.status, 2)
+    assert.match(missing.stderr, /run npm install first/)
+
+    fs.writeFileSync(path.join(root, '.pnp.cjs'), '')
+    const pnp = run()
+    assert.strictEqual(pnp.status, 2)
+    assert.strictEqual(pnp.stdout, '')
+    assert.match(pnp.stderr, /Yarn PnP detected:.*nodeLinker: node-modules.*yarn install/)
+    assert.doesNotMatch(pnp.stderr, /npm install/)
+
+    // A leftover PnP marker must not hide an installed plugin.
+    pkg(root, 'node_modules/fastify-test', { name: 'fastify-test', version: '1.0.0' }, { 'index.js': fp('5.x') })
+    assert.strictEqual(scan(root).plugins[0].name, 'fastify-test')
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
+})
+
 test('declaredRanges falls back to peerDependencies.fastify for runtime metadata', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'f6c-dyn-'))
   try {

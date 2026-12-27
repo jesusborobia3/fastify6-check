@@ -129,7 +129,12 @@ function safeSat (v, r) { try { return satisfies(v, r) } catch { return true } }
 
 function scan (root, { target = '6.0.0' } = {}) {
   const nm = path.join(root, 'node_modules')
-  if (!fs.existsSync(nm)) throw new Error(`no node_modules in ${root}: run npm install first`)
+  if (!fs.existsSync(nm)) {
+    if (fs.existsSync(path.join(root, '.pnp.cjs'))) {
+      throw new Error(`Yarn PnP detected: no node_modules in ${root}. Set nodeLinker: node-modules in .yarnrc.yml and run yarn install before checking.`)
+    }
+    throw new Error(`no node_modules in ${root}: run npm install first`)
+  }
   const rootPkg = readJson(path.join(root, 'package.json')) || {}
   const direct = new Set(Object.keys({ ...rootPkg.dependencies, ...rootPkg.devDependencies, ...rootPkg.optionalDependencies }))
   const current = installedFastify(root)
