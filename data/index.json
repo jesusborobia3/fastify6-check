@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:59:15.548Z",
+ "generated": "2026-12-31T20:56:25.150Z",
  "source": "https://raw.githubusercontent.com/fastify/fastify/main/docs/Guides/Ecosystem.md",
  "target": "6.0.0",
  "fastifyLatest": "5.12.10",
@@ -794,8 +794,8 @@
    "name": "@fastify/oauth2",
    "section": "core",
    "repo": "https://github.com/fastify/fastify-oauth2",
-   "version": "8.3.3",
-   "published": "2026-12-09T14:47:56.304Z",
+   "version": "8.4.0",
+   "published": "2026-12-31T10:46:21.332Z",
    "deprecated": null,
    "ranges": [
     "5.x"
@@ -806,8 +806,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "8.3.3",
-    "tested": "2026-12-29",
+    "version": "8.4.0",
+    "tested": "2026-12-31",
     "fastify": "6.0.0-rc.0",
     "real": "version-ok",
     "sim": "mismatch",
@@ -1453,7 +1453,7 @@
     "5.x"
    ],
    "peer": ">=5",
-   "next": null,
+   "next": "11.0.0-rc.0",
    "status": "breaks",
    "brokenNow": false,
    "peerBlocks": false,
@@ -3361,8 +3361,8 @@
    "name": "fastify-lcache",
    "section": "community",
    "repo": "https://github.com/denbon05/fastify-lcache",
-   "version": "3.0.8",
-   "published": "2026-09-14T10:17:13.297Z",
+   "version": "3.1.0",
+   "published": "2026-12-31T12:20:20.624Z",
    "deprecated": null,
    "ranges": [
     ">=4.10.0 <6"
@@ -3373,8 +3373,8 @@
    "brokenNow": false,
    "peerBlocks": true,
    "probe": {
-    "version": "3.0.8",
-    "tested": "2026-12-29",
+    "version": "3.1.0",
+    "tested": "2026-12-31",
     "fastify": "6.0.0-rc.0",
     "real": "loads",
     "sim": "mismatch",
@@ -3486,8 +3486,8 @@
    "name": "fastify-metrics",
    "section": "community",
    "repo": "https://gitlab.com/m03geek/fastify-metrics",
-   "version": "15.0.2",
-   "published": "2026-12-09T17:20:35.798Z",
+   "version": "15.1.1",
+   "published": "2026-12-30T23:16:04.647Z",
    "deprecated": null,
    "ranges": [
     ">=5.0.0"
@@ -3498,8 +3498,8 @@
    "brokenNow": false,
    "peerBlocks": false,
    "probe": {
-    "version": "15.0.2",
-    "tested": "2026-12-29",
+    "version": "15.1.1",
+    "tested": "2026-12-31",
     "fastify": "6.0.0-rc.0",
     "real": "loads",
     "sim": "version-ok",

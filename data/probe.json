@@ -301,16 +301,16 @@
    "sim": "loads"
   },
   "fastify-lcache": {
-   "version": "3.0.8",
-   "tested": "2026-12-29",
+   "version": "3.1.0",
+   "tested": "2026-12-31",
    "fastify": "6.0.0-rc.0",
    "real": "loads",
    "sim": "mismatch",
    "error": "mismatch: fastify-plugin: @fastify/lcache - expected '>=4.10.0 <6' fastify version, '6.0.0' is installed"
   },
   "fastify-metrics": {
-   "version": "15.0.2",
-   "tested": "2026-12-29",
+   "version": "15.1.1",
+   "tested": "2026-12-31",
    "fastify": "6.0.0-rc.0",
    "real": "loads",
    "sim": "version-ok",
@@ -448,8 +448,8 @@
    ]
   },
   "@fastify/oauth2": {
-   "version": "8.3.3",
-   "tested": "2026-12-29",
+   "version": "8.4.0",
+   "tested": "2026-12-31",
    "fastify": "6.0.0-rc.0",
    "real": "version-ok",
    "sim": "mismatch",
@@ -1495,5 +1495,5 @@
   }
  },
  "fastify": "6.0.0-rc.0",
- "updated": "2026-12-29T12:59:05.501Z"
+ "updated": "2026-12-31T20:56:21.480Z"
 }
